@@ -1,0 +1,4446 @@
+{
+  "updated": "2026-12-18",
+  "from": "2026-11-19",
+  "jobs": [
+    {
+      "id": 1214390,
+      "title": "中学1V1学习教练（C）",
+      "company": "好未来集团",
+      "brand": "好未来集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.tal.com/campus/positions/6c2438e6-493f-4a57-85ad-c07ac73eae6e",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "语文教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中学语文科目知识功底",
+        "沟通能力",
+        "表达",
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-17T09:44:01",
+      "first_seen_at": "2026-12-17T20:11:07.014024",
+      "last_seen_at": "2026-12-17T20:12:05.791326"
+    },
+    {
+      "id": 1212213,
+      "title": "2027级管理培训生（培训类）",
+      "company": "民生人寿保险股份有限公司",
+      "brand": "民生人寿保险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2l9z1c3DCBRB3sBV2E1zqYXE.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231675737034261797",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "培训策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "教育学类",
+        "市场营销",
+        "人力资源管理"
+      ],
+      "graduation_requirement": "2027级管理培训生（培训类）\n应届毕业生，专业不限，金融、保险、教育、人力资源管理、市场营销等相关专业优先。",
+      "major_requirement": "应届毕业生，专业不限，金融、保险、教育、人力资源管理、市场营销等相关专业优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 12000,
+      "skills": [
+        "控场能力",
+        "文字组织能力",
+        "活动策划能力"
+      ],
+      "posted_at": "2026-12-16T09:00:00",
+      "first_seen_at": "2026-12-16T20:33:03.492327",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1212357,
+      "title": "2026年校园招聘-培训讲师岗（潍坊）",
+      "company": "富德生命人寿",
+      "brand": "富德生命人寿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41S6GA7nUNy2imIFj4RUgh.jpg",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/sino-life/149337#/job/10b1d0f6-1ea8-4b6c-abca-0e553d8357e2",
+      "status": "open",
+      "cities": [
+        "潍坊"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "潍坊"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "2026年校园招聘-培训讲师岗（潍坊）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-16T03:45:38",
+      "first_seen_at": "2026-12-16T20:42:37.569997",
+      "last_seen_at": "2026-12-17T20:37:28.125735"
+    },
+    {
+      "id": 1214998,
+      "title": "特殊教育学校教师",
+      "company": "珠海市香洲区教育局",
+      "brand": "珠海市香洲区教育局",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://zp.zhxzjyj.cn:9090",
+      "status": "open",
+      "cities": [
+        "珠海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "珠海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "2027年珠海市香洲区公开招聘公办学校教师（第二批）",
+      "major_requirement": "专业要求：须符合岗位专业要求，具体详见《2027年珠海市香洲区公开招聘公办学校教师（第二批）岗位一览表》",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "招聘岗位相应学科初级中学及以上学段教师资格证",
+        "普通话水平"
+      ],
+      "posted_at": "2026-12-14T13:12:00",
+      "first_seen_at": "2026-12-18T11:24:58.897710",
+      "last_seen_at": "2026-12-18T11:26:17.745177"
+    },
+    {
+      "id": 1214997,
+      "title": "中小学教师",
+      "company": "珠海市香洲区教育局",
+      "brand": "珠海市香洲区教育局",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://zp.zhxzjyj.cn:9090",
+      "status": "open",
+      "cities": [
+        "珠海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "珠海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "须符合岗位专业要求，具体详见《2027年珠海市香洲区公开招聘公办学校教师（第二批）岗位一览表》",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "招聘岗位相应学科初级中学及以上学段教师资格证",
+        "普通话水平"
+      ],
+      "posted_at": "2026-12-14T13:12:00",
+      "first_seen_at": "2026-12-18T11:24:58.897710",
+      "last_seen_at": "2026-12-18T11:26:26.433093"
+    },
+    {
+      "id": 1207368,
+      "title": "27校招-海外业务中学数学教研",
+      "company": "好未来集团",
+      "brand": "好未来集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/164593#/job/06058cca-0955-4cac-ac01-b058492b2444",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "课程设计",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "数学类",
+        "数学与应用数学"
+      ],
+      "graduation_requirement": "27校招-海外业务中学数学教研\n国内/海外知名院校毕业，能以英语作为日常工作语言；数学/理工科相关专业，数学能力强；",
+      "major_requirement": "数学/理工科相关专业，数学能力强",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "20年以上",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语作为日常工作语言",
+        "数学能力强"
+      ],
+      "posted_at": "2026-12-14T09:24:54",
+      "first_seen_at": "2026-12-14T20:26:56.787083",
+      "last_seen_at": "2026-12-17T20:20:43.407321"
+    },
+    {
+      "id": 1207701,
+      "title": "27校招-海外业务中学数学教研",
+      "company": "好未来集团",
+      "brand": "好未来集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.tal.com/campus/positions/06058cca-0955-4cac-ac01-b058492b2444",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "课程设计",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "数学类",
+        "数学与应用数学"
+      ],
+      "graduation_requirement": "27校招-海外业务中学数学教研",
+      "major_requirement": "数学/理工科相关专业，数学能力强",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "20年以上",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语作为日常工作语言",
+        "数学能力强"
+      ],
+      "posted_at": "2026-12-14T09:24:02",
+      "first_seen_at": "2026-12-14T21:00:39.024118",
+      "last_seen_at": "2026-12-17T20:11:07.014024"
+    },
+    {
+      "id": 1207931,
+      "title": "网络营销与直播电商教师",
+      "company": "浙江横店影视职业学院",
+      "brand": "浙江横店影视职业学院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231399718863766807",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "人工智能",
+        "艺术学",
+        "摄影"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "岗位基础要求：硕士研究生及以上学历，专业对口。\n数字媒体、人工智能、摄影、编导等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "网络营销",
+        "直播",
+        "新媒体运营流程及策略",
+        "电商数据分析工具",
+        "短视频剪辑等相关软件"
+      ],
+      "posted_at": "2026-12-14T08:29:17",
+      "first_seen_at": "2026-12-14T21:16:20.923644",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1202830,
+      "title": "培训规划与运营专员(J10062)",
+      "company": "广州虹科电子科技有限公司",
+      "brand": "广州虹科电子科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kOYxX4ihbL525fijTAZx0v.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230808725693138059",
+      "status": "open",
+      "cities": [
+        "上海",
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "培训策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "心理学",
+        "通信工程",
+        "自动化类",
+        "计算机类",
+        "生物医学",
+        "管理学",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科以上学历，市场营销、管理学、心理学等相关专业，自动化类、计算机类、通信类、生物医学类、仪器控制类、电子电气类等工科尤佳。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 15000,
+      "skills": [
+        "沟通表达能力",
+        "外联拓展能力",
+        "英语口语和书面表达能力"
+      ],
+      "posted_at": "2026-12-10T06:38:24",
+      "first_seen_at": "2026-12-10T21:06:57.578150",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1205752,
+      "title": "人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（成安县支公司）(J81071)",
+      "company": "中国人保",
+      "brand": "中国人保",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=f001a7d0-28d0-47f9-9f1c-ac3a3767bca7",
+      "status": "open",
+      "cities": [
+        "邯郸"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "邯郸"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "法律英语",
+        "医学",
+        "科技艺术"
+      ],
+      "graduation_requirement": "人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（成安县支公司）(J81071)",
+      "major_requirement": "本科及以上，法律、医学、科技、金融、保险、经济、理工类专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件",
+        "基本业务和监管机构的相关要求"
+      ],
+      "posted_at": "2026-12-10T01:41:02",
+      "first_seen_at": "2026-12-12T01:24:59.206073",
+      "last_seen_at": "2026-12-17T21:32:19.692534"
+    },
+    {
+      "id": 1205754,
+      "title": "人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（昌黎县支公司）(J81073)",
+      "company": "人保寿险公司",
+      "brand": "人保寿险公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=9c328a12-49d0-459c-94f2-3f8e4b913cd2",
+      "status": "open",
+      "cities": [
+        "秦皇岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "秦皇岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "法律英语",
+        "医学",
+        "科技艺术"
+      ],
+      "graduation_requirement": "人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（昌黎县支公司）(J81073)",
+      "major_requirement": "本科及以上，法律、医学、科技、金融、保险、经济、理工类专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件",
+        "基本业务和监管机构的相关要求",
+        "公司的管理制度和流程"
+      ],
+      "posted_at": "2026-12-10T01:39:43",
+      "first_seen_at": "2026-12-12T01:24:59.206073",
+      "last_seen_at": "2026-12-17T21:32:19.692534"
+    },
+    {
+      "id": 1205755,
+      "title": "人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（古冶县支公司）(J81074)",
+      "company": "中国人保",
+      "brand": "中国人保",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=e5a21438-a1ce-4fc4-8d48-95cea0d08e07",
+      "status": "open",
+      "cities": [
+        "唐山"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "唐山"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "法律英语",
+        "医学",
+        "科技艺术"
+      ],
+      "graduation_requirement": "人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（古冶县支公司）(J81074)",
+      "major_requirement": "本科及以上，法律、医学、科技、金融、保险、经济、理工类专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件",
+        "基本业务和监管机构的相关要求"
+      ],
+      "posted_at": "2026-12-10T01:39:10",
+      "first_seen_at": "2026-12-12T01:24:59.206073",
+      "last_seen_at": "2026-12-17T21:32:19.692534"
+    },
+    {
+      "id": 1202934,
+      "title": "安全技术与管理专业教师",
+      "company": "三亚城市职业学院",
+      "brand": "三亚城市职业学院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pHw4s3QohJr4dy3CxLjKUb.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230773333434565766",
+      "status": "open",
+      "cities": [
+        "三亚"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "三亚"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "安全工程",
+        "消防工程",
+        "应急管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士研究生及以上学历，安全工程、安全技术与管理、消防工程、应急管理、建筑安全等相关专业等相关专业。对于副高级及以上专业技术职称或具有2年以上企业核心技术岗位企业安全管理、安全检测、应急救援、消防技术服务等一线工程实践经历，持有高级职业资格证书者，学历可适当放宽。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "统筹规划",
+        "团队管理",
+        "校企沟通能力",
+        "校企对接能力"
+      ],
+      "posted_at": "2026-12-10T00:46:56",
+      "first_seen_at": "2026-12-10T21:06:57.578150",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1202789,
+      "title": "小学各科目老师",
+      "company": "河北阳光教育科技集团有限公司",
+      "brand": "河北阳光教育科技集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oelnw3LalAv4BjV0R1r6X3X.jpg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230782806421144710",
+      "status": "open",
+      "cities": [
+        "石家庄"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "石家庄"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "小学教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "统招本科、硕士及博士学历，应往届毕业生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T16:00:00",
+      "first_seen_at": "2026-12-10T21:06:57.578150",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1202788,
+      "title": "初高中各科目老师",
+      "company": "河北阳光教育科技集团有限公司",
+      "brand": "河北阳光教育科技集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oelnw3LalAv4BjV0R1r6X3X.jpg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230782806773466246",
+      "status": "open",
+      "cities": [
+        "石家庄"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "石家庄"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "教育学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "教学相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T16:00:00",
+      "first_seen_at": "2026-12-10T21:06:57.578150",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1200875,
+      "title": "人工智能/机器人乐高教师—接收24-27届",
+      "company": "北京学而思教育科技有限公司",
+      "brand": "北京学而思教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230681828434904203",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "特长培训",
+      "category_l3": "乐高教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "人工智能/机器人乐高教师—接收24-27届",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 16000,
+      "salary_max": 25000,
+      "skills": [
+        "普通话标准",
+        "python"
+      ],
+      "posted_at": "2026-12-09T09:38:02",
+      "first_seen_at": "2026-12-09T21:07:16.011474",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1198776,
+      "title": "心理教师（2027）",
+      "company": "上海海事职业技术学院",
+      "brand": "上海海事职业技术学院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2JQ9l02n2RwT2QCtB6paZ4d.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229940997780407126",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "心理教师（2027）\n应届生要在规定时间内取得毕业证、学位证；境外学历须提供教育部留学服务中心认证。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大学生心理健康教育、教学、咨询、团辅及科研能力",
+        "沟通能力",
+        "组织能力",
+        "语言表达能力",
+        "英文阅读、口语表达及写作能力",
+        "计算机操作技能"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T19:05:22.289758",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1198015,
+      "title": "高中英语1对1教师-沈阳分校-27校招",
+      "company": "北京学而思教育科技有限公司",
+      "brand": "北京学而思教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/140048#/job/81f1c974-67a6-4f42-9957-0b23a726bb99",
+      "status": "open",
+      "cities": [
+        "沈阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "沈阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "英语"
+      ],
+      "graduation_requirement": "高中英语1对1教师-沈阳分校-27校招\n本科及以上应届毕业生，英语相关专业优先；",
+      "major_requirement": "英语相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-08T08:49:58",
+      "first_seen_at": "2026-12-08T20:29:53.820559",
+      "last_seen_at": "2026-12-17T20:56:44.236604"
+    },
+    {
+      "id": 1197594,
+      "title": "北京-励步国际素养教师（英语方向）",
+      "company": "好未来",
+      "brand": "好未来",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/164593#/job/4c1bb493-091a-491c-8358-3e9580f5b7db",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海",
+        "南京",
+        "广州",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "英语"
+      ],
+      "graduation_requirement": "1.2027届本科及以上学历，英语相关专业优先；外语类院校毕业、有海外留学经历者加分；",
+      "major_requirement": "英语相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10,
+      "salary_max": 15,
+      "skills": [
+        "英语功底",
+        "英文口语标准流利",
+        "全英文授课",
+        "内部教学带教",
+        "新人培训"
+      ],
+      "posted_at": "2026-12-08T07:14:53",
+      "first_seen_at": "2026-12-08T20:07:52.661020",
+      "last_seen_at": "2026-12-17T20:20:43.407321"
+    },
+    {
+      "id": 1198630,
+      "title": "编程主讲（C++方向）-27秋招",
+      "company": "作业帮",
+      "brand": "作业帮",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1yU7tz3QAN5m4fu9HR1lkUfd.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/zuoyebang/148035#/job/d1cb14a4-9533-4555-8c9a-c24ec88d2b02",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "特长培训",
+      "category_l3": "少儿编程老师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "教育技术学"
+      ],
+      "graduation_requirement": "编程主讲（C++方向）-27秋招\n2027届应届毕业生，师范类院校教育技术专业或者信息技术专业优先；",
+      "major_requirement": "师范类院校教育技术专业或者信息技术专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C++编程语言",
+        "信息学竞赛（CSP-J/S、NOIP等）题型、赛制及备赛策略",
+        "普通话",
+        "课堂控场能力"
+      ],
+      "posted_at": "2026-12-08T02:30:28",
+      "first_seen_at": "2026-12-08T21:16:38.983444",
+      "last_seen_at": "2026-12-17T21:15:02.818016"
+    },
+    {
+      "id": 1196258,
+      "title": "北京-励步国际素养教师（英语方向）",
+      "company": "好未来集团",
+      "brand": "好未来集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.tal.com/campus/positions/4c1bb493-091a-491c-8358-3e9580f5b7db",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海",
+        "南京",
+        "广州",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "英语"
+      ],
+      "graduation_requirement": "2027届本科及以上学历",
+      "major_requirement": "英语相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语功底",
+        "英文口语标准流利",
+        "全英文授课"
+      ],
+      "posted_at": "2026-12-07T08:48:03",
+      "first_seen_at": "2026-12-07T21:21:58.225824",
+      "last_seen_at": "2026-12-17T20:11:07.014024"
+    },
+    {
+      "id": 1195989,
+      "title": "人保寿险-深圳市分公司-综合类-新人培训岗-（培训部）(J79490)",
+      "company": "中国人民人寿保险股份有限公司深圳市分公司",
+      "brand": "中国人保",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c2bf33d2969d61ce1cba958ba0fc7d0f176c41d77c97153d9238f1afba34245e.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230120057349342045",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "培训策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "人工智能",
+        "科技艺术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业不限；科技、人工智能，数据等理工科专业优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件",
+        "沟通、协调能力",
+        "综合分析能力",
+        "文字表达能力"
+      ],
+      "posted_at": "2026-12-05T12:36:59",
+      "first_seen_at": "2026-12-07T20:58:51.873400",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1193375,
+      "title": "镇江分校-教务",
+      "company": "好未来集团",
+      "brand": "好未来集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.tal.com/campus/kg8Meh/positions/a3e4e9bf-5dd9-44a1-b279-94ae404577f2",
+      "status": "open",
+      "cities": [
+        "镇江"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "镇江"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育行政",
+      "category_l3": "教务管理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "招聘类型：校园招聘",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-04T09:58:02",
+      "first_seen_at": "2026-12-04T21:14:07.148290",
+      "last_seen_at": "2026-12-08T16:15:07.168321"
+    },
+    {
+      "id": 1193719,
+      "title": "雪球-佛山-英语主讲",
+      "company": "作业帮",
+      "brand": "作业帮",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1yU7tz3QAN5m4fu9HR1lkUfd.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/dff13daa-d267-4a10-a6b8-59468ddd3aba",
+      "status": "open",
+      "cities": [
+        "佛山"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "佛山"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "27届本科及以上学历",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "有班课教学经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "班课教学经验",
+        "教学功底"
+      ],
+      "posted_at": "2026-12-04T06:16:24",
+      "first_seen_at": "2026-12-04T22:10:31.348964",
+      "last_seen_at": "2026-12-17T20:54:21.921653"
+    },
+    {
+      "id": 1192700,
+      "title": "高中历史教师",
+      "company": "河北雄安博奥高级中学有限公司",
+      "brand": "河北雄安博奥高级中学",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229943898393281367",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "文科教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业对口",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "现代化教学设备"
+      ],
+      "posted_at": "2026-12-03T16:00:00",
+      "first_seen_at": "2026-12-04T20:25:26.145448",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1192698,
+      "title": "高中地理教师",
+      "company": "河北雄安博奥高级中学有限公司",
+      "brand": "河北雄安博奥高级中学",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229944003049554780",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "地理教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，专业对口；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "现代化教学设备"
+      ],
+      "posted_at": "2026-12-03T16:00:00",
+      "first_seen_at": "2026-12-04T20:25:26.145448",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1192696,
+      "title": "高中化学教师",
+      "company": "河北雄安博奥高级中学有限公司",
+      "brand": "河北雄安博奥高级中学",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229944088848237393",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "化学教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "化学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科以上学历：化学相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [],
+      "posted_at": "2026-12-03T16:00:00",
+      "first_seen_at": "2026-12-04T20:25:26.145448",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1191742,
+      "title": "基础课教师（2027）",
+      "company": "上海海事职业技术学院",
+      "brand": "上海海事职业技术学院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2JQ9l02n2RwT2QCtB6paZ4d.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229938934182843133",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "基础课教师（2027）",
+      "major_requirement": "入职后 1 年内需获得高校教师资格证，取得相应数学或相关专业证书。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "专业至少一个核心领域的知识",
+        "教学管理办法",
+        "教学理论基础",
+        "教学能力",
+        "学生管理能力",
+        "主持开展一定科研、教研项目的能力",
+        "指导学生开展学术、学科竞赛",
+        "高校教师资格证",
+        "数学或相关专业证书"
+      ],
+      "posted_at": "2026-12-03T16:00:00",
+      "first_seen_at": "2026-12-04T19:05:21.239170",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1190148,
+      "title": "企业文化培训岗",
+      "company": "吉利汽车集团",
+      "brand": "吉利汽车集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GIRzb16XFKeKvQs72hOXjv.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/7dbc64ae-d693-4840-8f9b-1de32fee15bd",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "培训策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届本科及以上学历毕业生，海外留学背景。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达",
+        "文字功底"
+      ],
+      "posted_at": "2026-12-03T09:39:43",
+      "first_seen_at": "2026-12-03T18:40:10.521520",
+      "last_seen_at": "2026-12-16T20:48:17.522830"
+    },
+    {
+      "id": 1184258,
+      "title": "太原--脑力思维教师(J68473)",
+      "company": "太原新东方学校",
+      "brand": "太原新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=0acb4df3-cf1b-42e1-b408-df27505aedc0",
+      "status": "open",
+      "cities": [
+        "太原"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "2026、2027届本科、硕士、海归毕业生，985/211/QS前100优先",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "教学流程和课程体系规划",
+        "分层设计",
+        "小组讨论",
+        "案例分析",
+        "多媒体展示"
+      ],
+      "posted_at": "2026-12-03T02:14:20",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1184265,
+      "title": "太原-双语素养教师(J68474)",
+      "company": "太原新东方学校",
+      "brand": "太原新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=1f94c336-52d3-47c6-95e1-5e68fd927b6d",
+      "status": "open",
+      "cities": [
+        "太原"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "早教老师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "2026、2027届本科、硕士、海归毕业生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-03T02:13:48",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1184268,
+      "title": "太原--高中语文教师(J68476)",
+      "company": "太原新东方学校",
+      "brand": "太原新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=ec4b4308-963c-40fd-ad0a-8724cd15c8a2",
+      "status": "open",
+      "cities": [
+        "太原"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "语文教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "2025、2026届本科、硕士、海归毕业生，985/211/QS前100优先",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "小组讨论",
+        "案例分析",
+        "多媒体展示"
+      ],
+      "posted_at": "2026-12-03T02:13:23",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1184272,
+      "title": "太原--高中英语教师(J68477)",
+      "company": "太原新东方学校",
+      "brand": "太原新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=3723506e-35b3-4bdf-b620-15723eb49672",
+      "status": "open",
+      "cities": [
+        "太原"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "2026、2027届本科、硕士、海归毕业生，985/211/QS前100优先",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "依据课程标准、教学大纲和学生的普遍学情规划完整的教学流程和课程体系",
+        "分层设计",
+        "多样化教学手段，如小组讨论、案例分析、多媒体展示"
+      ],
+      "posted_at": "2026-12-03T02:12:25",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1184274,
+      "title": "太原--学习机语文教师(J68479)",
+      "company": "太原新东方学校",
+      "brand": "太原新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=d980f303-f07a-4bfe-8a7b-1207c6f11910",
+      "status": "open",
+      "cities": [
+        "太原"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "语文教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "2026、2027届本科、硕士、海归毕业生，985/211/QS前100优先",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "教学流程和课程体系规划",
+        "教学进度安排",
+        "分层设计",
+        "小组讨论",
+        "案例分析",
+        "多媒体展示"
+      ],
+      "posted_at": "2026-12-03T02:12:20",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1188615,
+      "title": "素养教师-26+27届",
+      "company": "北京学而思教育科技有限公司",
+      "brand": "北京学而思教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229769288511132222",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "素养教师-26+27届\n应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [
+        "表达流畅"
+      ],
+      "posted_at": "2026-12-02T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188554,
+      "title": "素养教师-26+27届【苏州】",
+      "company": "北京学而思教育科技有限公司",
+      "brand": "北京学而思教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229768850843894428",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "小学教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "素养教师-26+27届【苏州】",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [],
+      "posted_at": "2026-12-02T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188553,
+      "title": "素养教师-26+27届【南京】",
+      "company": "北京学而思教育科技有限公司",
+      "brand": "北京学而思教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229769103240335933",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "素养教师-26+27届【南京】",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [
+        "表达流畅"
+      ],
+      "posted_at": "2026-12-02T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1184180,
+      "title": "苏州—高中英语班课教师【27届】(J68469)",
+      "company": "苏州新东方学校",
+      "brand": "苏州新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=535a32e0-3230-45b2-aa8b-2c3096a42d6e",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "苏州—高中英语班课教师【27届】(J68469)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "2027届，本科及以上学历，专业不限。\n相关专业可优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 25000,
+      "skills": [
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-02T09:26:55",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1184183,
+      "title": "苏州-故事表演教师【2027届】(J68468)",
+      "company": "苏州新东方学校",
+      "brand": "苏州新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=fef0e6f8-3bdb-4185-a7ee-2c17b796968f",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "特长培训",
+      "category_l3": "表演教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "苏州-故事表演教师【2027届】(J68468)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "2027届，本科及以上学历，专业不限。\n相关专业可优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-02T09:25:48",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1184199,
+      "title": "苏州-智能脑开发教师【2027届】(J68467)",
+      "company": "苏州新东方学校",
+      "brand": "苏州新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=d9f1cc39-9aaf-4c62-ad22-eea5b32f91e7",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "苏州-智能脑开发教师【2027届】(J68467)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "专业不限。相关专业可优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-02T09:24:49",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1184211,
+      "title": "苏州-高中班级部数学教学管培生【27届】(J68466)",
+      "company": "苏州新东方学校",
+      "brand": "苏州新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=f944a640-c629-4edb-adfe-dd1eac279098",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "数学教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "苏州-高中班级部数学教学管培生【27届】(J68466)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "2027届，本科及以上学历，专业不限。\n相关专业可优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 25000,
+      "salary_max": 40000,
+      "skills": [
+        "专业知识功底",
+        "普通话标准",
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-12-02T09:23:39",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1184215,
+      "title": "苏州-中学学习机物理教师【2027届】(J68465)",
+      "company": "苏州新东方学校",
+      "brand": "苏州新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=5cdf9e26-8610-477c-ae5a-8d246fecfc03",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "物理教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "苏州-中学学习机物理教师【2027届】(J68465)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "2027届，本科及以上学历，专业不限。\n相关专业可优先考虑；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-02T09:21:44",
+      "first_seen_at": "2026-12-03T16:06:09.771083",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1188603,
+      "title": "体育教师",
+      "company": "浙江横店影视职业学院",
+      "brand": "浙江横店影视职业学院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229626926350729231",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "教育学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士研究生及以上学历，专业对口。\n体育专业健美操方向。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4000,
+      "salary_max": 8000,
+      "skills": [
+        "健美操方向",
+        "健美国家二级运动员及以上证书",
+        "国家裁判员证书"
+      ],
+      "posted_at": "2026-12-02T02:58:29",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188604,
+      "title": "计算机教师",
+      "company": "浙江横店影视职业学院",
+      "brand": "浙江横店影视职业学院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229626884105703418",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机、信息技术、人工智能等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "office、wps等传统办公软件",
+        "人工智能领域有突出专长",
+        "实际人工智能项目"
+      ],
+      "posted_at": "2026-12-02T02:58:02",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188605,
+      "title": "舞台艺术设计与制作教师",
+      "company": "浙江横店影视职业学院",
+      "brand": "浙江横店影视职业学院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229626837599256591",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "戏剧影视美术设计"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业对口。\n舞台、戏剧影视、灯光设计专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4000,
+      "salary_max": 8000,
+      "skills": [
+        "各种灯光参数、功能、使用方法",
+        "各种灯具连接和原理",
+        "灯光控台操控",
+        "灯光编程及运用"
+      ],
+      "posted_at": "2026-12-02T02:57:13",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1190634,
+      "title": "北京/广州/深圳-少儿英语老师",
+      "company": "好未来教育",
+      "brand": "好未来教育",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/164593#/job/6d57cd3f-f75b-45aa-90e0-6c1a89b9eb6c",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海",
+        "南京",
+        "广州",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "英语"
+      ],
+      "graduation_requirement": "2027届本科及以上学历，英语相关专业优先；外语类院校毕业、有海外留学经历者加分；",
+      "major_requirement": "英语相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10,
+      "salary_max": 15,
+      "skills": [
+        "英语功底",
+        "英文口语标准流利",
+        "全英文授课"
+      ],
+      "posted_at": "2026-12-01T04:05:52",
+      "first_seen_at": "2026-12-03T18:55:08.677237",
+      "last_seen_at": "2026-12-17T20:20:43.407321"
+    },
+    {
+      "id": 1186553,
+      "title": "【27届校招】海外技术讲师培训生",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7714181296306178330/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程"
+      ],
+      "graduation_requirement": "【27届校招】海外技术讲师培训生",
+      "major_requirement": "机械与车辆工程、汽车工程、电子电气工程及其自动化等相关专业，英语可作为工作语言",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语可作为工作语言",
+        "技术学习与转化能力",
+        "AI运营能力",
+        "课程设计",
+        "教学能力"
+      ],
+      "posted_at": "2026-11-30T20:07:41.124000",
+      "first_seen_at": "2026-12-03T16:51:23.930747",
+      "last_seen_at": "2026-12-17T19:33:19.761820"
+    },
+    {
+      "id": 1186542,
+      "title": "【27届校招】海外技术讲师培训生",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7714181296306178330/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程"
+      ],
+      "graduation_requirement": "【27届校招】海外技术讲师培训生",
+      "major_requirement": "机械与车辆工程、汽车工程、电子电气工程及其自动化等相关专业，英语可作为工作语言；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语可作为工作语言",
+        "技术学习与转化能力",
+        "AI运营能力",
+        "课程设计及教学能力"
+      ],
+      "posted_at": "2026-11-30T20:07:41.124000",
+      "first_seen_at": "2026-12-03T16:50:58.517172",
+      "last_seen_at": "2026-12-17T19:33:03.878457"
+    },
+    {
+      "id": 1183083,
+      "title": "27届H业务线校招-精品班学部-学科二讲",
+      "company": "高途",
+      "brand": "高途",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/ceec6a9bcd7c73543a17672e54fbb2bf73ff7145075470922f3b1b5925caee19.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bjhl/102145#/job/b6d71096-decd-4e5a-b6b8-2ecead616431",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "助教",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "27届H业务线校招-精品班学部-学科二讲",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-30T16:39:01",
+      "first_seen_at": "2026-11-30T21:31:22.391825",
+      "last_seen_at": "2026-12-17T19:20:21.481564"
+    },
+    {
+      "id": 1188613,
+      "title": "培训讲师岗（国有正式编制）",
+      "company": "新华人寿保险股份有限公司金华中心支公司",
+      "brand": "新华人寿保险股份有限公司金华中心支公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229469154434875420",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类"
+      ],
+      "graduation_requirement": "优秀应届生亦可",
+      "major_requirement": "专业不限，师范、金融类优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "一年以上同业相关工作经验优先，优秀应届生亦可",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 10000,
+      "skills": [
+        "组织协调能力",
+        "沟通能力",
+        "口头表达能力",
+        "营销策划能力",
+        "研究分析能力",
+        "市场敏锐性"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1183176,
+      "title": "27校招-初中理科教研",
+      "company": "好未来",
+      "brand": "好未来",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/164593#/job/8737fb68-bf4f-4364-8d48-d7cedf360a06",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "课程设计",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "教育学",
+        "数学类",
+        "物理学类",
+        "化学"
+      ],
+      "graduation_requirement": "27校招-初中理科教研\n2027届本科及以上应届毕业生，数学、物理、化学、教育学等相关专业优先。",
+      "major_requirement": "2027届本科及以上应届毕业生，数学、物理、化学、教育学等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "初中数学、物理或化学核心知识及常见学习难点",
+        "逻辑分析、文字表达、题目分析和内容审校能力",
+        "办公AI软件"
+      ],
+      "posted_at": "2026-11-30T11:29:29",
+      "first_seen_at": "2026-11-30T21:37:49.345727",
+      "last_seen_at": "2026-12-17T20:20:43.407321"
+    },
+    {
+      "id": 1182429,
+      "title": "学生管理岗（2701）",
+      "company": "青岛远洋船员职业学院",
+      "brand": "青岛远洋船员职业学院",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229366174792552442",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育行政",
+      "category_l3": "班主任/辅导员",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "哲学",
+        "法学",
+        "政治学类",
+        "社会学",
+        "马克思主义理论",
+        "教育学",
+        "力学类",
+        "机械工程",
+        "船舶与海洋工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "交通运输工程、船舶与海洋工程、力学、机械工程、哲学、法学、政治学、社会学、马克思主义理论、中共党史党建学、教育学、军队指挥学、军队政治工作学等相关专业；博士研究生专业不限",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [
+        "高等教育学、心理学基础",
+        "青年大学生心理发展规律",
+        "常见心理危机识别基础知识",
+        "思想政治教育相关理论知识",
+        "高校思政工作、立德树人相关政策文件",
+        "法学基础",
+        "《普通高等学校学生管理规定》《高等教育法》",
+        "学生学籍管理、奖惩、资助、违纪处分相关法规制度",
+        "学生事务管理专业知识",
+        "学生奖助贷补、评优评先、征兵入伍、就业指导、宿舍管理、团学工作、突发事件处置等业务知识",
+        "思想教育与谈心谈话能力",
+        "危机事件处置能力",
+        "组织管理能力",
+        "事务统筹能力",
+        "沟通协调能力",
+        "调查研判能力"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T20:41:56.060479",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1180357,
+      "title": "高中语文教师",
+      "company": "保定市宏利佳高级中学有限公司",
+      "brand": "保定市宏利佳高级中学",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/AaGRz3GymbA3btoji3fEbhi.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229336718816317445",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "语文教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "有教师资格证（应届生需在入职一年内考取）",
+      "major_requirement": "师范类相关相近专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "教师资格证"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1180356,
+      "title": "高中数学教师",
+      "company": "保定市宏利佳高级中学有限公司",
+      "brand": "保定市宏利佳高级中学",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/AaGRz3GymbA3btoji3fEbhi.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229336718816382981",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "数学教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "有教师资格证（应届生需在入职一年内考取）",
+      "major_requirement": "师范类相关相近专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "教师资格证"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1180355,
+      "title": "高中英语教师",
+      "company": "保定市宏利佳高级中学有限公司",
+      "brand": "保定市宏利佳高级中学",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/AaGRz3GymbA3btoji3fEbhi.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229336718833094661",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "有教师资格证（应届生需在入职一年内考取）",
+      "major_requirement": "师范类相关相近专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "教师资格证"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1180354,
+      "title": "高中物理教师",
+      "company": "保定市宏利佳高级中学有限公司",
+      "brand": "保定市宏利佳高级中学",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/AaGRz3GymbA3btoji3fEbhi.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229336718833160197",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "物理教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "有教师资格证（应届生需在入职一年内考取）",
+      "major_requirement": "师范类相关相近专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "教师资格证"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1180353,
+      "title": "高中化学教师",
+      "company": "保定市宏利佳高级中学有限公司",
+      "brand": "保定市宏利佳高级中学",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/AaGRz3GymbA3btoji3fEbhi.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229336718849871877",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "化学教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生需在入职一年内考取",
+      "major_requirement": "师范类相关相近专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "教师资格证"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1176794,
+      "title": "青岛学校-助教(J68333)",
+      "company": "青岛新东方学校",
+      "brand": "青岛新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=cb5b4256-863f-4c99-8e9d-486ac0e34c24",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育行政",
+      "category_l3": "教务管理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语基础扎实"
+      ],
+      "posted_at": "2026-11-27T15:55:03",
+      "first_seen_at": "2026-11-27T19:02:40.990648",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1178641,
+      "title": "雪球-深圳-数学主讲",
+      "company": "作业帮",
+      "brand": "作业帮",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1yU7tz3QAN5m4fu9HR1lkUfd.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/ef6d0160-1b60-4a83-9543-ee88d2a71fe2",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "数学教师",
+      "education_min": "bachelor",
+      "years_min": 1,
+      "years_max": 3,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "27届本科及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "有班课教学经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "班课教学",
+        "教学功底"
+      ],
+      "posted_at": "2026-11-27T14:13:12",
+      "first_seen_at": "2026-11-27T21:24:05.106567",
+      "last_seen_at": "2026-12-17T20:54:21.921653"
+    },
+    {
+      "id": 1175373,
+      "title": "课案设计与培训管理岗（2701）",
+      "company": "青岛远洋船员职业学院",
+      "brand": "青岛远洋船员职业学院",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228800131137277656",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "课程设计",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "哲学",
+        "政治学类",
+        "国际政治",
+        "马克思主义理论"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "学历专业要求：哲学、政治学、马克思主义理论、中共党史党建学、国际政治等相关专业，博士研究生；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [
+        "党的基本理论和马克思主义基本原理",
+        "课程大纲编写",
+        "教案／课件",
+        "学习活动设计",
+        "案例开发",
+        "微课、线上课程、研讨课、沙盘、行动学习等多种授课形式设计方法",
+        "人才梯队建设",
+        "胜任力模型",
+        "岗位能力标准",
+        "干部培养",
+        "内训师队伍建设",
+        "企业战略",
+        "业务流程",
+        "组织管理基础",
+        "国企／央企党建工作要求及其他专项培训要求",
+        "学习平台运营",
+        "线上直播",
+        "数字化学习资源制作",
+        "培训知识产权",
+        "课件版权",
+        "培训安全管理",
+        "员工培训相关制度要求",
+        "课案设计／课程开发能力",
+        "培训项目全流程管理能力",
+        "需求挖掘与业务洞察能力",
+        "内训师赋能能力",
+        "文字撰写与数据分析能力",
+        "学习创新能力"
+      ],
+      "posted_at": "2026-11-26T00:00:00",
+      "first_seen_at": "2026-11-26T20:40:14.612014",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1175372,
+      "title": "课案设计与培训管理岗（2702）",
+      "company": "青岛远洋船员职业学院",
+      "brand": "青岛远洋船员职业学院",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228801204157681361",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "课程设计",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "智能制造工程",
+        "新能源科学与工程",
+        "电气工程及其自动化",
+        "电子科学与技术",
+        "智能科学与技术",
+        "数据科学与大数据技术",
+        "船舶与海洋工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历专业要求：智能制造工程、数字化与智能制造、智能科学与技术、交通运输工程、船舶与海洋工程、新能源科学与工程、电气工程及其自动化、新能源动力工程、数据科学与大数据技术、电子科学与技术等相关专业，硕士研究生及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [
+        "数字智能、新能源科学、船舶制造等产业领域的技术发展趋势与行业应用场景",
+        "课程大纲编写",
+        "教案／课件",
+        "学习活动设计",
+        "案例开发",
+        "微课、线上课程、研讨课、沙盘、行动学习等多种授课形式设计方法",
+        "人才梯队建设、胜任力模型、岗位能力标准、干部培养、内训师队伍建设相关知识",
+        "企业战略、业务流程、组织管理基础",
+        "国企／央企党建工作要求及其他专项培训要求",
+        "学习平台运营、线上直播、数字化学习资源制作基础知识",
+        "培训知识产权、课件版权、培训安全管理、员工培训相关制度要求",
+        "课案设计／课程开发能力",
+        "培训需求调研",
+        "课程大纲、教案PPT、教学案例、学习活动、配套练习、评估工具",
+        "培训项目全流程管理能力",
+        "培训项目策划、方案编制、资源协调、组织实施、过程管控、培训复盘、效果评估",
+        "培训预算管控",
+        "需求挖掘与业务洞察能力",
+        "内训师赋能能力",
+        "文字撰写与数据分析能力",
+        "培训方案、课程教案、培训总结、调研报告、汇报材料、培训新闻撰写",
+        "课程案例编撰",
+        "参训率、满意度、学习成果统计",
+        "培训评估报告",
+        "学习创新能力"
+      ],
+      "posted_at": "2026-11-26T00:00:00",
+      "first_seen_at": "2026-11-26T20:40:14.612014",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1173076,
+      "title": "人保寿险-河南分公司-综合类-综合内勤岗-2027届校招（南阳培训部）(J81021)",
+      "company": "人保寿险-河南分公司",
+      "brand": "人保寿险-河南分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/campus/detail?jobAdId=30301ff5-95a8-4013-8626-87049017c5d1",
+      "status": "open",
+      "cities": [
+        "南阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "南阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "保险学"
+      ],
+      "graduation_requirement": "人保寿险-河南分公司-综合类-综合内勤岗-2027届校招（南阳培训部）(J81021)",
+      "major_requirement": "大学本科及以上学历，专业不限，保险、经济等专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件"
+      ],
+      "posted_at": "2026-11-25T11:22:06",
+      "first_seen_at": "2026-11-25T21:53:37.951273",
+      "last_seen_at": "2026-12-17T21:32:19.692534"
+    },
+    {
+      "id": 1169361,
+      "title": "人保寿险-黑龙江省分公司-综合类-哈尔滨银保部督训管理岗-2027单独聘用(J81013)",
+      "company": "人保寿险黑龙江省分公司",
+      "brand": "人保寿险黑龙江省分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/social/detail?jobAdId=1d8ff7f7-767a-4278-9b0b-b92fb3424d7c",
+      "status": "open",
+      "cities": [
+        "哈尔滨"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "黑龙江",
+          "city": "哈尔滨"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": null,
+      "years_min": 2,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "人保寿险-黑龙江省分公司-综合类-哈尔滨银保部督训管理岗-2027单独聘用(J81013)",
+      "major_requirement": "7.具有大学本科及以上学历,专业不限",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各类办公软件",
+        "相关法律法规和监管文件",
+        "基本政策和监管机构的相关要求",
+        "公司的管理制度和流程"
+      ],
+      "posted_at": "2026-11-24T15:35:59",
+      "first_seen_at": "2026-11-24T22:00:12.741911",
+      "last_seen_at": "2026-12-17T21:32:19.692534"
+    },
+    {
+      "id": 1167101,
+      "title": "【长沙27届校招】高中班课化学教师(J68241)",
+      "company": "长沙新东方学校",
+      "brand": "长沙新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=470ee31e-1eda-48a3-9259-27586a982813",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "化学教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "化学"
+      ],
+      "graduation_requirement": "【长沙27届校招】高中班课化学教师(J68241)",
+      "major_requirement": "本科及以上学历，学科相关专业，985、211院校优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "表达能力"
+      ],
+      "posted_at": "2026-11-24T10:49:49",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1167100,
+      "title": "【长沙27届校招】高中班课数学教师(J68239)",
+      "company": "长沙新东方学校",
+      "brand": "长沙新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=9a51b609-dbed-4705-83a7-7fcfeea50e06",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "数学教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "理学"
+      ],
+      "graduation_requirement": "【长沙27届校招】高中班课数学教师(J68239)",
+      "major_requirement": "本科及以上学历，学科相关专业，985、211院校优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-24T10:49:49",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1167098,
+      "title": "【长沙27届校招】高中班课英语教师(J68238)",
+      "company": "长沙新东方学校",
+      "brand": "长沙新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=83f7d9d9-94a8-48c7-84f3-1dc50ff96cc6",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "英语"
+      ],
+      "graduation_requirement": "【长沙27届校招】高中班课英语教师(J68238)",
+      "major_requirement": "本科及以上学历，学科相关专业，985、211院校优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "教学方法"
+      ],
+      "posted_at": "2026-11-24T10:49:49",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1167096,
+      "title": "【长沙27届校招】高中班课物理教师(J68237)",
+      "company": "长沙新东方学校",
+      "brand": "长沙新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=1bf5d585-5de8-4213-9938-30417b170979",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "物理教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "理学"
+      ],
+      "graduation_requirement": "【长沙27届校招】高中班课物理教师(J68237)",
+      "major_requirement": "本科及以上学历，学科相关专业，985、211院校优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "教学方法"
+      ],
+      "posted_at": "2026-11-24T10:49:49",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1167095,
+      "title": "【长沙27届校招】高中一对一物理教师(J68236)",
+      "company": "长沙新东方学校",
+      "brand": "长沙新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=74069bc3-034a-4871-9fc9-4f11694c4473",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "物理教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "【长沙27届校招】高中一对一物理教师(J68236)",
+      "major_requirement": "相关专业毕业，成绩功底良好；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-24T10:49:49",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1167093,
+      "title": "【长沙27届校招】智慧学习语文教师(J68233)",
+      "company": "新东方",
+      "brand": "新东方",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=563ddde4-f1f4-4b2c-bf2a-7b14d5533f4f",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "语文教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "【长沙27届校招】智慧学习语文教师(J68233)",
+      "major_requirement": "本科及以上学历，985、211院校及相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语表达能力",
+        "口语及普通话标准",
+        "青少心理",
+        "控场能力"
+      ],
+      "posted_at": "2026-11-24T10:49:49",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1167090,
+      "title": "【长沙27届校招】高中一对一化学教师(J68230)",
+      "company": "新东方",
+      "brand": "新东方",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=5b09a9c4-0359-48cc-9ce5-9082f649e360",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "化学教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "【长沙27届校招】高中一对一化学教师(J68230)",
+      "major_requirement": "相关专业毕业，成绩功底良好；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-24T10:49:49",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1167057,
+      "title": "潍坊-分级阅读教师-27校招(J68247)",
+      "company": "潍坊新东方学校",
+      "brand": "潍坊新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=e2319b2e-f1b2-4f46-b01f-b6b6e7d3353e",
+      "status": "open",
+      "cities": [
+        "潍坊"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "潍坊"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "潍坊-分级阅读教师-27校招(J68247)",
+      "major_requirement": "统招本科及以上学历，相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "可接受应届无经验，入职有统一培训",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 120000,
+      "salary_max": 150000,
+      "skills": [],
+      "posted_at": "2026-11-24T09:50:08",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1167059,
+      "title": "潍坊-数独教师-27校招(J68246)",
+      "company": "潍坊新东方学校",
+      "brand": "潍坊新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=93271c78-c4eb-4e39-8d7d-61847e1ce362",
+      "status": "open",
+      "cities": [
+        "潍坊"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "潍坊"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "数学教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "潍坊-数独教师-27校招(J68246)\n可接受应届无经验，入职有统一培训",
+      "major_requirement": "统招本科及以上学历，相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "可接受应届无经验，入职有统一培训",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 120000,
+      "salary_max": 150000,
+      "skills": [],
+      "posted_at": "2026-11-24T09:45:01",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1167060,
+      "title": "潍坊-博文素养教师-27校招(J68245)",
+      "company": "新东方",
+      "brand": "新东方",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=527afec1-5b5b-4daf-a920-2348efca12ae",
+      "status": "open",
+      "cities": [
+        "潍坊"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "潍坊"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "语文教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "潍坊-博文素养教师-27校招(J68245)",
+      "major_requirement": "统招本科及以上学历，相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "可接受应届无经验，入职有统一培训",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 120000,
+      "salary_max": 150000,
+      "skills": [],
+      "posted_at": "2026-11-24T09:42:54",
+      "first_seen_at": "2026-11-24T19:02:25.465686",
+      "last_seen_at": "2026-12-17T19:07:25.966164"
+    },
+    {
+      "id": 1166519,
+      "title": "*27 届校招-广州高中教师（数物化英）",
+      "company": "卓越教育集团",
+      "brand": "卓越教育集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HXg1wXRQhW3oy9Q43qBNeJ.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU63366915bef57c270741e277/pb/posDetail.html?postId=6b03bdf6e71196a618f33173&postType=campus",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "高中教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "27 届校招-广州高中教师（数物化英）",
+      "major_requirement": "专业不限，学科相关专业加分",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "普通话标准",
+        "灵活科学的教学方法"
+      ],
+      "posted_at": "2026-11-23T12:15:43",
+      "first_seen_at": "2026-11-23T23:32:37.975328",
+      "last_seen_at": "2026-12-11T17:04:15.128159"
+    },
+    {
+      "id": 1158284,
+      "title": "高中教师-生物-校招",
+      "company": "卓越教育集团",
+      "brand": "卓越教育集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HXg1wXRQhW3oy9Q43qBNeJ.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU63366915bef57c270741e277/pb/posDetail.html?postId=6afeb34380d178ea73b03639&postType=campus",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "生物教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "悦学事业部广州27届校园招聘",
+      "major_requirement": "专业不限，学科相关专业加分",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "普通话",
+        "灵活科学的教学方法",
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-11-19T16:28:48",
+      "first_seen_at": "2026-11-19T23:18:54.081270",
+      "last_seen_at": "2026-12-12T03:48:12.942145"
+    },
+    {
+      "id": 1158286,
+      "title": "高中教师-历史-校招",
+      "company": "卓越教育集团",
+      "brand": "卓越教育集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HXg1wXRQhW3oy9Q43qBNeJ.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU63366915bef57c270741e277/pb/posDetail.html?postId=6afeb228e71196a618f09194&postType=campus",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "高中教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "悦学事业部广州27届校园招聘",
+      "major_requirement": "本科及以上学历，专业不限，学科相关专业加分；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "普通话标准",
+        "灵活科学的教学方法",
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-11-19T16:24:04",
+      "first_seen_at": "2026-11-19T23:18:54.081270",
+      "last_seen_at": "2026-12-12T03:47:14.315883"
+    },
+    {
+      "id": 1158287,
+      "title": "高中教师-政治-校招",
+      "company": "卓越教育集团",
+      "brand": "卓越教育集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HXg1wXRQhW3oy9Q43qBNeJ.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU63366915bef57c270741e277/pb/posDetail.html?postId=6afeb0f41a94d530979c4630&postType=campus",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "高中教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "悦学事业部广州27届校园招聘",
+      "major_requirement": "本科及以上学历，专业不限，学科相关专业加分；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "普通话标准",
+        "灵活科学的教学方法",
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-11-19T16:18:54",
+      "first_seen_at": "2026-11-19T23:18:54.081270",
+      "last_seen_at": "2026-12-12T03:47:10.183908"
+    },
+    {
+      "id": 1158288,
+      "title": "27/26/25届亲子高中生物校招教师",
+      "company": "卓越教育集团",
+      "brand": "卓越教育集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HXg1wXRQhW3oy9Q43qBNeJ.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU63366915bef57c270741e277/pb/posDetail.html?postId=6afea5be80d178ea73b01f81&postType=campus",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "生物教师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "27/26/25届亲子高中生物校招教师\n本科及以上学历，2027/2026/2025届理工科专业毕业，教学经验不限；",
+      "major_requirement": "本科及以上学历，2027/2026/2025届理工科专业毕业，教学经验不限；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "教学经验不限",
+      "graduation_years": [
+        2027,
+        2026,
+        2025
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "理工科学科功底",
+        "沟通表达技巧"
+      ],
+      "posted_at": "2026-11-19T15:31:06",
+      "first_seen_at": "2026-11-19T23:18:54.081270",
+      "last_seen_at": "2026-12-12T03:47:07.523894"
+    },
+    {
+      "id": 1157767,
+      "title": "人寿-浙江分公司-高客方向教育训练（2027年校招）(J90803)",
+      "company": "泰康保险集团股份有限公司",
+      "brand": "泰康",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
+      "company_tags": [],
+      "url": "https://jobtaikang.zhiye.com/campus/detail?jobAdId=0debb1d8-7ebe-44f4-8e66-0c0570ee9f3b",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "培训策划",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "人寿-浙江分公司-高客方向教育训练（2027年校招）(J90803)",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "金融保险、养老、医疗健康、营销等知识",
+        "OFFICE办公软件",
+        "OA办公自动化系统",
+        "普通话能力",
+        "规范的文秘材料书写"
+      ],
+      "posted_at": "2026-11-19T12:05:41",
+      "first_seen_at": "2026-11-19T22:12:16.308061",
+      "last_seen_at": "2026-12-17T20:44:40.950367"
+    }
+  ]
+}
