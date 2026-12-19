@@ -1,7 +1,342 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
+    {
+      "id": 1216588,
+      "title": "西安趣味C++校园招聘(J17193)",
+      "company": "核桃编程",
+      "brand": "核桃编程",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/P88d24tQ2SZ1H73VK4fcdqz.svg",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://hetao101.zhiye.com/campus/detail?jobAdId=5d0f98f9-dd77-49a6-a969-1160cdd83d14",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育行政",
+      "category_l3": "班主任/辅导员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "1、2020-2027应届毕业生（27届需全职实习），统招本科及以上学历，理工科专业优先；",
+      "major_requirement": "理工科专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-18T09:11:22",
+      "first_seen_at": "2026-12-18T21:26:40.153431",
+      "last_seen_at": "2026-12-18T21:27:07.787160"
+    },
+    {
+      "id": 1216252,
+      "title": "人寿-贵州分公司(遵义中支) 卓越训练(2027校招)(J91414)",
+      "company": "泰康保险集团股份有限公司",
+      "brand": "泰康",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
+      "company_tags": [],
+      "url": "https://jobtaikang.zhiye.com/campus/detail?jobAdId=f62a1b55-6ec7-402d-918a-f93561689915",
+      "status": "open",
+      "cities": [
+        "遵义"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "贵州",
+          "city": "遵义"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教育产品研发",
+      "category_l3": "培训策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "教育学",
+        "心理学",
+        "人力资源管理"
+      ],
+      "graduation_requirement": "人寿-贵州分公司(遵义中支) 卓越训练(2027校招)(J91414)",
+      "major_requirement": "本科及以上学历,人力资源管理、心理学、教育学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "培训需求分析、课程设计、效果评估的专业工具",
+        "课程开发和教学设计能力",
+        "办公软件",
+        "培训管理系统",
+        "成人学习理论和培训方法",
+        "沟通协调能力",
+        "组织能力",
+        "演讲和表达能力"
+      ],
+      "posted_at": "2026-12-18T07:23:36",
+      "first_seen_at": "2026-12-18T20:54:46.633541",
+      "last_seen_at": "2026-12-18T20:56:48.901097"
+    },
+    {
+      "id": 1215201,
+      "title": "苏州-高中个性化化学教师【27届】(J68737)",
+      "company": "苏州新东方学校",
+      "brand": "苏州新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=2cbcb532-3317-4d1a-847e-15b73f25554a",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "化学教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "苏州-高中个性化化学教师【27届】(J68737)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "专业不限。\n理工科相关专业可优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-18T07:17:09",
+      "first_seen_at": "2026-12-18T19:07:23.724051",
+      "last_seen_at": "2026-12-18T19:09:32.685989"
+    },
+    {
+      "id": 1215202,
+      "title": "苏州—高中物理班课教师【27届】(J68736)",
+      "company": "苏州新东方学校",
+      "brand": "苏州新东方学校",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=21d7ea93-b30e-48f5-8d84-606b08f6ccd0",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "物理教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "苏州—高中物理班课教师【27届】(J68736)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "专业不限。相关专业可优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "普通话标准",
+        "表达能力强"
+      ],
+      "posted_at": "2026-12-18T07:13:48",
+      "first_seen_at": "2026-12-18T19:07:23.724051",
+      "last_seen_at": "2026-12-18T19:09:19.043229"
+    },
+    {
+      "id": 1215451,
+      "title": "中国电力党校分校科研助理岗",
+      "company": "江苏常熟发电有限公司",
+      "brand": "江苏常熟发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231945858600405011",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "其他教育培训职位",
+      "category_l3": "其他教育培训职位",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "法学"
+      ],
+      "graduation_requirement": "2027年应届毕业生，硕士研究生及以上学历。\n2027年7月31日前未取得学历和学位证书的。",
+      "major_requirement": "招聘专业：马克思主任理论类，专业相同或相近。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T19:23:58.212741",
+      "last_seen_at": "2026-12-18T19:35:21.155848"
+    },
+    {
+      "id": 1215365,
+      "title": "中国电力党校分校科研助理岗",
+      "company": "江苏常熟发电有限公司",
+      "brand": "江苏常熟发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231945858600405011",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "其他教育培训职位",
+      "category_l3": "其他教育培训职位",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "法学"
+      ],
+      "graduation_requirement": "2027年应届毕业生，硕士研究生及以上学历。\n2027年7月31日前未取得学历和学位证书的。",
+      "major_requirement": "招聘专业：马克思主任理论类，专业相同或相近。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T19:21:38.845127",
+      "last_seen_at": "2026-12-18T19:43:32.132296"
+    },
     {
       "id": 1214390,
       "title": "中学1V1学习教练（C）",
@@ -54,7 +389,7 @@
       ],
       "posted_at": "2026-12-17T09:44:01",
       "first_seen_at": "2026-12-17T20:11:07.014024",
-      "last_seen_at": "2026-12-17T20:12:05.791326"
+      "last_seen_at": "2026-12-18T20:36:47.312325"
     },
     {
       "id": 1212213,
@@ -113,7 +448,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1212357,
@@ -162,7 +497,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:45:38",
       "first_seen_at": "2026-12-16T20:42:37.569997",
-      "last_seen_at": "2026-12-17T20:37:28.125735"
+      "last_seen_at": "2026-12-18T20:35:10.349379"
     },
     {
       "id": 1214998,
@@ -318,7 +653,7 @@
       ],
       "posted_at": "2026-12-14T09:24:54",
       "first_seen_at": "2026-12-14T20:26:56.787083",
-      "last_seen_at": "2026-12-17T20:20:43.407321"
+      "last_seen_at": "2026-12-18T20:22:53.329026"
     },
     {
       "id": 1207701,
@@ -375,7 +710,7 @@
       ],
       "posted_at": "2026-12-14T09:24:02",
       "first_seen_at": "2026-12-14T21:00:39.024118",
-      "last_seen_at": "2026-12-17T20:11:07.014024"
+      "last_seen_at": "2026-12-18T20:36:47.312325"
     },
     {
       "id": 1207931,
@@ -432,7 +767,7 @@
       ],
       "posted_at": "2026-12-14T08:29:17",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1202830,
@@ -500,7 +835,7 @@
       ],
       "posted_at": "2026-12-10T06:38:24",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1205752,
@@ -561,7 +896,7 @@
       ],
       "posted_at": "2026-12-10T01:41:02",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-17T21:32:19.692534"
+      "last_seen_at": "2026-12-18T21:43:00.876174"
     },
     {
       "id": 1205754,
@@ -623,7 +958,7 @@
       ],
       "posted_at": "2026-12-10T01:39:43",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-17T21:32:19.692534"
+      "last_seen_at": "2026-12-18T21:43:00.876174"
     },
     {
       "id": 1205755,
@@ -684,7 +1019,7 @@
       ],
       "posted_at": "2026-12-10T01:39:10",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-17T21:32:19.692534"
+      "last_seen_at": "2026-12-18T21:43:00.876174"
     },
     {
       "id": 1202934,
@@ -740,7 +1075,7 @@
       ],
       "posted_at": "2026-12-10T00:46:56",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1202789,
@@ -787,7 +1122,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1202788,
@@ -836,7 +1171,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1200875,
@@ -891,7 +1226,7 @@
       ],
       "posted_at": "2026-12-09T09:38:02",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1198776,
@@ -949,7 +1284,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:05:22.289758",
-      "last_seen_at": "2026-12-17T19:05:37.239927"
+      "last_seen_at": "2026-12-18T19:05:58.256159"
     },
     {
       "id": 1198015,
@@ -1000,7 +1335,7 @@
       "skills": [],
       "posted_at": "2026-12-08T08:49:58",
       "first_seen_at": "2026-12-08T20:29:53.820559",
-      "last_seen_at": "2026-12-17T20:56:44.236604"
+      "last_seen_at": "2026-12-18T21:02:51.470768"
     },
     {
       "id": 1197594,
@@ -1084,7 +1419,7 @@
       ],
       "posted_at": "2026-12-08T07:14:53",
       "first_seen_at": "2026-12-08T20:07:52.661020",
-      "last_seen_at": "2026-12-17T20:20:43.407321"
+      "last_seen_at": "2026-12-18T20:22:53.329026"
     },
     {
       "id": 1198630,
@@ -1142,7 +1477,7 @@
       ],
       "posted_at": "2026-12-08T02:30:28",
       "first_seen_at": "2026-12-08T21:16:38.983444",
-      "last_seen_at": "2026-12-17T21:15:02.818016"
+      "last_seen_at": "2026-12-18T21:21:59.946992"
     },
     {
       "id": 1196258,
@@ -1223,7 +1558,7 @@
       ],
       "posted_at": "2026-12-07T08:48:03",
       "first_seen_at": "2026-12-07T21:21:58.225824",
-      "last_seen_at": "2026-12-17T20:11:07.014024"
+      "last_seen_at": "2026-12-18T20:36:47.312325"
     },
     {
       "id": 1195989,
@@ -1278,7 +1613,7 @@
       ],
       "posted_at": "2026-12-05T12:36:59",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1193375,
@@ -1381,7 +1716,7 @@
       ],
       "posted_at": "2026-12-04T06:16:24",
       "first_seen_at": "2026-12-04T22:10:31.348964",
-      "last_seen_at": "2026-12-17T20:54:21.921653"
+      "last_seen_at": "2026-12-18T20:54:23.047318"
     },
     {
       "id": 1192700,
@@ -1430,7 +1765,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1192698,
@@ -1479,7 +1814,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1192696,
@@ -1528,7 +1863,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1191742,
@@ -1589,7 +1924,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:05:21.239170",
-      "last_seen_at": "2026-12-17T19:05:37.239927"
+      "last_seen_at": "2026-12-18T19:05:58.256159"
     },
     {
       "id": 1190148,
@@ -1699,7 +2034,7 @@
       ],
       "posted_at": "2026-12-03T02:14:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1184265,
@@ -1751,7 +2086,7 @@
       "skills": [],
       "posted_at": "2026-12-03T02:13:48",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1184268,
@@ -1807,7 +2142,7 @@
       ],
       "posted_at": "2026-12-03T02:13:23",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1184272,
@@ -1863,7 +2198,7 @@
       ],
       "posted_at": "2026-12-03T02:12:25",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1184274,
@@ -1922,7 +2257,7 @@
       ],
       "posted_at": "2026-12-03T02:12:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1188615,
@@ -1974,7 +2309,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188554,
@@ -2024,7 +2359,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188553,
@@ -2076,7 +2411,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1184180,
@@ -2129,7 +2464,7 @@
       ],
       "posted_at": "2026-12-02T09:26:55",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1184183,
@@ -2182,7 +2517,7 @@
       ],
       "posted_at": "2026-12-02T09:25:48",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1184199,
@@ -2235,115 +2570,7 @@
       ],
       "posted_at": "2026-12-02T09:24:49",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
-    },
-    {
-      "id": 1184211,
-      "title": "苏州-高中班级部数学教学管培生【27届】(J68466)",
-      "company": "苏州新东方学校",
-      "brand": "苏州新东方学校",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=f944a640-c629-4edb-adfe-dd1eac279098",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "数学教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "苏州-高中班级部数学教学管培生【27届】(J68466)\n2027届，本科及以上学历，专业不限。",
-      "major_requirement": "2027届，本科及以上学历，专业不限。\n相关专业可优先；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 25000,
-      "salary_max": 40000,
-      "skills": [
-        "专业知识功底",
-        "普通话标准",
-        "沟通表达能力"
-      ],
-      "posted_at": "2026-12-02T09:23:39",
-      "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
-    },
-    {
-      "id": 1184215,
-      "title": "苏州-中学学习机物理教师【2027届】(J68465)",
-      "company": "苏州新东方学校",
-      "brand": "苏州新东方学校",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=5cdf9e26-8610-477c-ae5a-8d246fecfc03",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "物理教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "苏州-中学学习机物理教师【2027届】(J68465)\n2027届，本科及以上学历，专业不限。",
-      "major_requirement": "2027届，本科及以上学历，专业不限。\n相关专业可优先考虑；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "普通话标准"
-      ],
-      "posted_at": "2026-12-02T09:21:44",
-      "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1188603,
@@ -2396,7 +2623,7 @@
       ],
       "posted_at": "2026-12-02T02:58:29",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188604,
@@ -2451,7 +2678,7 @@
       ],
       "posted_at": "2026-12-02T02:58:02",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188605,
@@ -2505,7 +2732,7 @@
       ],
       "posted_at": "2026-12-02T02:57:13",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1190634,
@@ -2587,7 +2814,7 @@
       ],
       "posted_at": "2026-12-01T04:05:52",
       "first_seen_at": "2026-12-03T18:55:08.677237",
-      "last_seen_at": "2026-12-17T20:20:43.407321"
+      "last_seen_at": "2026-12-18T20:22:53.329026"
     },
     {
       "id": 1186553,
@@ -2647,7 +2874,7 @@
       ],
       "posted_at": "2026-11-30T20:07:41.124000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-17T19:33:19.761820"
+      "last_seen_at": "2026-12-18T19:36:19.274742"
     },
     {
       "id": 1186542,
@@ -2706,7 +2933,7 @@
       ],
       "posted_at": "2026-11-30T20:07:41.124000",
       "first_seen_at": "2026-12-03T16:50:58.517172",
-      "last_seen_at": "2026-12-17T19:33:03.878457"
+      "last_seen_at": "2026-12-18T19:35:56.310507"
     },
     {
       "id": 1183083,
@@ -2757,7 +2984,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:39:01",
       "first_seen_at": "2026-11-30T21:31:22.391825",
-      "last_seen_at": "2026-12-17T19:20:21.481564"
+      "last_seen_at": "2026-12-18T19:21:45.414091"
     },
     {
       "id": 1188613,
@@ -2815,7 +3042,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1183176,
@@ -2876,7 +3103,7 @@
       ],
       "posted_at": "2026-11-30T11:29:29",
       "first_seen_at": "2026-11-30T21:37:49.345727",
-      "last_seen_at": "2026-12-17T20:20:43.407321"
+      "last_seen_at": "2026-12-18T20:22:53.329026"
     },
     {
       "id": 1182429,
@@ -2952,7 +3179,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T20:41:56.060479",
-      "last_seen_at": "2026-12-17T19:05:37.239927"
+      "last_seen_at": "2026-12-18T19:05:58.256159"
     },
     {
       "id": 1180357,
@@ -3001,7 +3228,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1180356,
@@ -3050,7 +3277,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1180355,
@@ -3099,7 +3326,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1180354,
@@ -3148,7 +3375,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1180353,
@@ -3197,7 +3424,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1176794,
@@ -3248,7 +3475,7 @@
       ],
       "posted_at": "2026-11-27T15:55:03",
       "first_seen_at": "2026-11-27T19:02:40.990648",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1178641,
@@ -3302,7 +3529,7 @@
       ],
       "posted_at": "2026-11-27T14:13:12",
       "first_seen_at": "2026-11-27T21:24:05.106567",
-      "last_seen_at": "2026-12-17T20:54:21.921653"
+      "last_seen_at": "2026-12-18T20:54:23.047318"
     },
     {
       "id": 1175373,
@@ -3385,7 +3612,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:40:14.612014",
-      "last_seen_at": "2026-12-17T19:05:37.239927"
+      "last_seen_at": "2026-12-18T19:05:58.256159"
     },
     {
       "id": 1175372,
@@ -3468,7 +3695,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:40:14.612014",
-      "last_seen_at": "2026-12-17T19:05:37.239927"
+      "last_seen_at": "2026-12-18T19:05:58.256159"
     },
     {
       "id": 1173076,
@@ -3524,7 +3751,7 @@
       ],
       "posted_at": "2026-11-25T11:22:06",
       "first_seen_at": "2026-11-25T21:53:37.951273",
-      "last_seen_at": "2026-12-17T21:32:19.692534"
+      "last_seen_at": "2026-12-18T21:43:00.876174"
     },
     {
       "id": 1169361,
@@ -3581,7 +3808,7 @@
       ],
       "posted_at": "2026-11-24T15:35:59",
       "first_seen_at": "2026-11-24T22:00:12.741911",
-      "last_seen_at": "2026-12-17T21:32:19.692534"
+      "last_seen_at": "2026-12-18T21:43:00.876174"
     },
     {
       "id": 1167101,
@@ -3636,7 +3863,7 @@
       ],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1167100,
@@ -3689,7 +3916,7 @@
       "skills": [],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1167098,
@@ -3744,7 +3971,7 @@
       ],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1167096,
@@ -3799,7 +4026,7 @@
       ],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1167095,
@@ -3850,7 +4077,7 @@
       "skills": [],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1167093,
@@ -3906,7 +4133,7 @@
       ],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1167090,
@@ -3957,7 +4184,7 @@
       "skills": [],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1167057,
@@ -4008,7 +4235,7 @@
       "skills": [],
       "posted_at": "2026-11-24T09:50:08",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1167059,
@@ -4059,7 +4286,7 @@
       "skills": [],
       "posted_at": "2026-11-24T09:45:01",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1167060,
@@ -4110,7 +4337,7 @@
       "skills": [],
       "posted_at": "2026-11-24T09:42:54",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-17T19:07:25.966164"
+      "last_seen_at": "2026-12-18T19:07:23.724051"
     },
     {
       "id": 1166519,
@@ -4165,282 +4392,6 @@
       "posted_at": "2026-11-23T12:15:43",
       "first_seen_at": "2026-11-23T23:32:37.975328",
       "last_seen_at": "2026-12-11T17:04:15.128159"
-    },
-    {
-      "id": 1158284,
-      "title": "高中教师-生物-校招",
-      "company": "卓越教育集团",
-      "brand": "卓越教育集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HXg1wXRQhW3oy9Q43qBNeJ.svg",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://wecruit.hotjob.cn/SU63366915bef57c270741e277/pb/posDetail.html?postId=6afeb34380d178ea73b03639&postType=campus",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "生物教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "悦学事业部广州27届校园招聘",
-      "major_requirement": "专业不限，学科相关专业加分",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "普通话",
-        "灵活科学的教学方法",
-        "沟通表达能力"
-      ],
-      "posted_at": "2026-11-19T16:28:48",
-      "first_seen_at": "2026-11-19T23:18:54.081270",
-      "last_seen_at": "2026-12-12T03:48:12.942145"
-    },
-    {
-      "id": 1158286,
-      "title": "高中教师-历史-校招",
-      "company": "卓越教育集团",
-      "brand": "卓越教育集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HXg1wXRQhW3oy9Q43qBNeJ.svg",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://wecruit.hotjob.cn/SU63366915bef57c270741e277/pb/posDetail.html?postId=6afeb228e71196a618f09194&postType=campus",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "高中教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "悦学事业部广州27届校园招聘",
-      "major_requirement": "本科及以上学历，专业不限，学科相关专业加分；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "普通话标准",
-        "灵活科学的教学方法",
-        "沟通表达能力"
-      ],
-      "posted_at": "2026-11-19T16:24:04",
-      "first_seen_at": "2026-11-19T23:18:54.081270",
-      "last_seen_at": "2026-12-12T03:47:14.315883"
-    },
-    {
-      "id": 1158287,
-      "title": "高中教师-政治-校招",
-      "company": "卓越教育集团",
-      "brand": "卓越教育集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HXg1wXRQhW3oy9Q43qBNeJ.svg",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://wecruit.hotjob.cn/SU63366915bef57c270741e277/pb/posDetail.html?postId=6afeb0f41a94d530979c4630&postType=campus",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "高中教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "悦学事业部广州27届校园招聘",
-      "major_requirement": "本科及以上学历，专业不限，学科相关专业加分；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "普通话标准",
-        "灵活科学的教学方法",
-        "沟通表达能力"
-      ],
-      "posted_at": "2026-11-19T16:18:54",
-      "first_seen_at": "2026-11-19T23:18:54.081270",
-      "last_seen_at": "2026-12-12T03:47:10.183908"
-    },
-    {
-      "id": 1158288,
-      "title": "27/26/25届亲子高中生物校招教师",
-      "company": "卓越教育集团",
-      "brand": "卓越教育集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/HXg1wXRQhW3oy9Q43qBNeJ.svg",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://wecruit.hotjob.cn/SU63366915bef57c270741e277/pb/posDetail.html?postId=6afea5be80d178ea73b01f81&postType=campus",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "生物教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "27/26/25届亲子高中生物校招教师\n本科及以上学历，2027/2026/2025届理工科专业毕业，教学经验不限；",
-      "major_requirement": "本科及以上学历，2027/2026/2025届理工科专业毕业，教学经验不限；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "教学经验不限",
-      "graduation_years": [
-        2027,
-        2026,
-        2025
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "理工科学科功底",
-        "沟通表达技巧"
-      ],
-      "posted_at": "2026-11-19T15:31:06",
-      "first_seen_at": "2026-11-19T23:18:54.081270",
-      "last_seen_at": "2026-12-12T03:47:07.523894"
-    },
-    {
-      "id": 1157767,
-      "title": "人寿-浙江分公司-高客方向教育训练（2027年校招）(J90803)",
-      "company": "泰康保险集团股份有限公司",
-      "brand": "泰康",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
-      "company_tags": [],
-      "url": "https://jobtaikang.zhiye.com/campus/detail?jobAdId=0debb1d8-7ebe-44f4-8e66-0c0570ee9f3b",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教育产品研发",
-      "category_l3": "培训策划",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "人寿-浙江分公司-高客方向教育训练（2027年校招）(J90803)",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "金融保险、养老、医疗健康、营销等知识",
-        "OFFICE办公软件",
-        "OA办公自动化系统",
-        "普通话能力",
-        "规范的文秘材料书写"
-      ],
-      "posted_at": "2026-11-19T12:05:41",
-      "first_seen_at": "2026-11-19T22:12:16.308061",
-      "last_seen_at": "2026-12-17T20:44:40.950367"
     }
   ]
 }
