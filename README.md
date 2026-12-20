@@ -1,8 +1,8 @@
 # 2027 教育培训校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），共 78 个，每天自动更新。
+最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），共 77 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_education_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -51,7 +51,7 @@
 ## 目录
 
 - [教师](#教师)（50）
-- [教育产品研发](#教育产品研发)（10）
+- [教育产品研发](#教育产品研发)（9）
 - [职业培训](#职业培训)（9）
 - [教育行政](#教育行政)（4）
 - [特长培训](#特长培训)（3）
@@ -70,6 +70,7 @@
 | 三亚城市职业学院 | 安全技术与管理专业教师 | 三亚 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202934.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 河北阳光教育科技集团 | 小学各科目老师 | 石家庄 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202789.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 河北阳光教育科技集团 | 初高中各科目老师 | 石家庄 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202788.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
+| 北京学而思教育科技 | 学而思总部岗位—高中1v1教师 | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1217004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 上海海事职业技术学院 | 心理教师（2027） | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1198776.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 北京学而思教育科技 | 高中英语1对1教师-沈阳分校-27校招 | 沈阳 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 好未来 | 北京-励步国际素养教师（英语方向） | 北京、上海、南京 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197594.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
@@ -86,7 +87,6 @@
 | 太原新东方学校 | 太原--学习机语文教师(J68479) | 太原 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1184274.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 北京学而思教育科技 | 素养教师-26+27届 | 合肥 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 北京学而思教育科技 | 素养教师-26+27届【苏州】 | 苏州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
-| 北京学而思教育科技 | 素养教师-26+27届【南京】 | 南京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 苏州新东方学校 | 苏州—高中英语班课教师【27届】(J68469) | 苏州 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1184180.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 苏州新东方学校 | 苏州-智能脑开发教师【2027届】(J68467) | 苏州 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1184199.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
 | 浙江横店影视职业学院 | 体育教师 | 金华 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1188603.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88) |
@@ -122,7 +122,6 @@
 | 好未来集团 | 27校招-海外业务中学数学教研 | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207701.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91) |
 | 广州虹科电子科技 | 培训规划与运营专员(J10062) | 上海、苏州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202830.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91) |
 | 中国人保 | 人保寿险-深圳市分公司-综合类-新人培训岗-（培训部）(J79490) | 深圳 | 2026-12-05 | — | [投递](https://jinliqiuzhi.com/jobs/1195989.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91) |
-| 吉利汽车集团 | 企业文化培训岗 | 宁波 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190148.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91) |
 | 好未来 | 27校招-初中理科教研 | 北京 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183176.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91) |
 | 青岛远洋船员职业学院 | 课案设计与培训管理岗（2701） | 青岛 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175373.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91) |
 | 青岛远洋船员职业学院 | 课案设计与培训管理岗（2702） | 青岛 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175372.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91) |
