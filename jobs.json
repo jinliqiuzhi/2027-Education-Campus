@@ -1,7 +1,288 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218869,
+      "title": "高中数学教师",
+      "company": "河北雄安博奥高级中学有限公司",
+      "brand": "河北雄安博奥高级中学",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232364274163390470",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "数学教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，专业对口",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 12000,
+      "skills": [
+        "沟通表达能力",
+        "现代化教学设备"
+      ],
+      "posted_at": "2026-12-21T00:11:33",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:19:27.826144"
+    },
+    {
+      "id": 1218870,
+      "title": "高中物理教师",
+      "company": "河北雄安博奥高级中学有限公司",
+      "brand": "河北雄安博奥高级中学",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232364220946057363",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "物理教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，专业对口；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 12000,
+      "skills": [
+        "现代化教学设备"
+      ],
+      "posted_at": "2026-12-21T00:10:59",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:19:25.078510"
+    },
+    {
+      "id": 1218872,
+      "title": "高中语文教师",
+      "company": "河北雄安博奥高级中学有限公司",
+      "brand": "河北雄安博奥高级中学",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232364093707651220",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "语文教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，专业对口",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 12000,
+      "skills": [
+        "现代化教学设备"
+      ],
+      "posted_at": "2026-12-21T00:09:44",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:18:13.814960"
+    },
+    {
+      "id": 1219039,
+      "title": "学而思主讲教师（base昆明）",
+      "company": "北京学而思教育科技有限公司",
+      "brand": "北京学而思教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232415474451744903",
+      "status": "open",
+      "cities": [
+        "昆明"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "云南",
+          "city": "昆明"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "理科教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上毕业生，敢于创新与挑战，富有创业精神；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:03:13.085724"
+    },
+    {
+      "id": 1218871,
+      "title": "高中英语教师",
+      "company": "河北雄安博奥高级中学有限公司",
+      "brand": "河北雄安博奥高级中学",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232364170043984017",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "英语"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，专业对口",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 12000,
+      "skills": [
+        "现代化教学设备",
+        "沟通表达能力",
+        "专四及以上"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:19:15.209663"
+    },
+    {
+      "id": 1219052,
+      "title": "小学教师",
+      "company": "上海长宁区乐读线上教育培训学校",
+      "brand": "上海长宁区乐读线上教育培训学校",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3RkrUHDYOWK1Ysjm73j9SLe.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232092029088172167",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "小学教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 105,
+      "salary_max": 105,
+      "skills": [],
+      "posted_at": "2026-12-19T03:06:48",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:03:19.628951"
+    },
     {
       "id": 1216588,
       "title": "西安趣味C++校园招聘(J17193)",
@@ -58,7 +339,7 @@
       "skills": [],
       "posted_at": "2026-12-18T09:11:22",
       "first_seen_at": "2026-12-18T21:26:40.153431",
-      "last_seen_at": "2026-12-20T21:30:40.432985"
+      "last_seen_at": "2026-12-21T21:36:54.417441"
     },
     {
       "id": 1216252,
@@ -120,7 +401,7 @@
       ],
       "posted_at": "2026-12-18T07:23:36",
       "first_seen_at": "2026-12-18T20:54:46.633541",
-      "last_seen_at": "2026-12-20T20:54:48.040887"
+      "last_seen_at": "2026-12-21T21:00:49.969248"
     },
     {
       "id": 1215201,
@@ -173,7 +454,7 @@
       ],
       "posted_at": "2026-12-18T07:17:09",
       "first_seen_at": "2026-12-18T19:07:23.724051",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1215202,
@@ -227,7 +508,108 @@
       ],
       "posted_at": "2026-12-18T07:13:48",
       "first_seen_at": "2026-12-18T19:07:23.724051",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
+    },
+    {
+      "id": 1218918,
+      "title": "学而思无锡分校-主讲教师岗（24届~27届可投）",
+      "company": "北京学而思教育科技有限公司",
+      "brand": "北京学而思教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231967123151263742",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "学而思无锡分校-主讲教师岗（24届~27届可投）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 11000,
+      "salary_max": 16000,
+      "skills": [],
+      "posted_at": "2026-12-18T06:26:16",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:17:18.206395"
+    },
+    {
+      "id": 1218919,
+      "title": "学而思27届校招-线下主讲教师-南通",
+      "company": "北京学而思教育科技有限公司",
+      "brand": "北京学而思教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231967066310051984",
+      "status": "open",
+      "cities": [
+        "南通"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南通"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "小学教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "学而思27届校招-线下主讲教师-南通",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [],
+      "posted_at": "2026-12-18T06:24:34",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:17:07.537933"
     },
     {
       "id": 1215451,
@@ -281,7 +663,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1215365,
@@ -335,7 +717,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1214390,
@@ -389,7 +771,56 @@
       ],
       "posted_at": "2026-12-17T09:44:01",
       "first_seen_at": "2026-12-17T20:11:07.014024",
-      "last_seen_at": "2026-12-20T20:59:15.063504"
+      "last_seen_at": "2026-12-21T21:10:23.338547"
+    },
+    {
+      "id": 1218961,
+      "title": "学而思素养老师-武汉分校",
+      "company": "北京学而思教育科技有限公司",
+      "brand": "北京学而思教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231837826667251726",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，专业不限，表达流畅，有较强的责任心和亲和力",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 13000,
+      "salary_max": 16000,
+      "skills": [
+        "表达流畅"
+      ],
+      "posted_at": "2026-12-16T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:15:13.131207"
     },
     {
       "id": 1212213,
@@ -448,7 +879,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1212357,
@@ -497,7 +928,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:45:38",
       "first_seen_at": "2026-12-16T20:42:37.569997",
-      "last_seen_at": "2026-12-20T22:59:33.414735"
+      "last_seen_at": "2026-12-21T20:53:57.515851"
     },
     {
       "id": 1214998,
@@ -653,7 +1084,7 @@
       ],
       "posted_at": "2026-12-14T09:24:54",
       "first_seen_at": "2026-12-14T20:26:56.787083",
-      "last_seen_at": "2026-12-20T21:54:26.963206"
+      "last_seen_at": "2026-12-21T20:19:02.614194"
     },
     {
       "id": 1207701,
@@ -710,7 +1141,7 @@
       ],
       "posted_at": "2026-12-14T09:24:02",
       "first_seen_at": "2026-12-14T21:00:39.024118",
-      "last_seen_at": "2026-12-20T20:59:15.063504"
+      "last_seen_at": "2026-12-21T21:10:23.338547"
     },
     {
       "id": 1207931,
@@ -767,7 +1198,7 @@
       ],
       "posted_at": "2026-12-14T08:29:17",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1202830,
@@ -835,7 +1266,7 @@
       ],
       "posted_at": "2026-12-10T06:38:24",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1205752,
@@ -896,7 +1327,7 @@
       ],
       "posted_at": "2026-12-10T01:41:02",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-20T21:44:19.905246"
+      "last_seen_at": "2026-12-21T21:48:22.737758"
     },
     {
       "id": 1205754,
@@ -958,7 +1389,7 @@
       ],
       "posted_at": "2026-12-10T01:39:43",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-20T21:44:19.905246"
+      "last_seen_at": "2026-12-21T21:48:22.737758"
     },
     {
       "id": 1205755,
@@ -1019,7 +1450,7 @@
       ],
       "posted_at": "2026-12-10T01:39:10",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-20T21:44:19.905246"
+      "last_seen_at": "2026-12-21T21:48:22.737758"
     },
     {
       "id": 1202934,
@@ -1075,7 +1506,7 @@
       ],
       "posted_at": "2026-12-10T00:46:56",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1202789,
@@ -1122,7 +1553,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1202788,
@@ -1171,7 +1602,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1200875,
@@ -1226,58 +1657,7 @@
       ],
       "posted_at": "2026-12-09T09:38:02",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1217004,
-      "title": "学而思总部岗位—高中1v1教师",
-      "company": "北京学而思教育科技有限公司",
-      "brand": "北京学而思教育科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230681780871496835",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "高中教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": "专业不限",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 15000,
-      "salary_max": 30000,
-      "skills": [
-        "表达流畅",
-        "普通话标准",
-        "沟通表达自然大方"
-      ],
-      "posted_at": "2026-12-09T09:37:14",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1198776,
@@ -1335,58 +1715,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:05:22.289758",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
-    },
-    {
-      "id": 1198015,
-      "title": "高中英语1对1教师-沈阳分校-27校招",
-      "company": "北京学而思教育科技有限公司",
-      "brand": "北京学而思教育科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
-      "company_tags": [],
-      "url": "https://app.mokahr.com/campus-recruitment/tal/140048#/job/81f1c974-67a6-4f42-9957-0b23a726bb99",
-      "status": "open",
-      "cities": [
-        "沈阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "沈阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "英语教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "英语"
-      ],
-      "graduation_requirement": "高中英语1对1教师-沈阳分校-27校招\n本科及以上应届毕业生，英语相关专业优先；",
-      "major_requirement": "英语相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-08T08:49:58",
-      "first_seen_at": "2026-12-08T20:29:53.820559",
-      "last_seen_at": "2026-12-20T23:44:32.610157"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1197594,
@@ -1470,7 +1799,7 @@
       ],
       "posted_at": "2026-12-08T07:14:53",
       "first_seen_at": "2026-12-08T20:07:52.661020",
-      "last_seen_at": "2026-12-20T21:54:26.963206"
+      "last_seen_at": "2026-12-21T20:19:02.614194"
     },
     {
       "id": 1198630,
@@ -1528,7 +1857,7 @@
       ],
       "posted_at": "2026-12-08T02:30:28",
       "first_seen_at": "2026-12-08T21:16:38.983444",
-      "last_seen_at": "2026-12-21T00:17:00.646221"
+      "last_seen_at": "2026-12-21T21:25:13.563298"
     },
     {
       "id": 1196258,
@@ -1609,14 +1938,14 @@
       ],
       "posted_at": "2026-12-07T08:48:03",
       "first_seen_at": "2026-12-07T21:21:58.225824",
-      "last_seen_at": "2026-12-20T20:59:15.063504"
+      "last_seen_at": "2026-12-21T21:10:23.338547"
     },
     {
       "id": 1195989,
       "title": "人保寿险-深圳市分公司-综合类-新人培训岗-（培训部）(J79490)",
       "company": "中国人民人寿保险股份有限公司深圳市分公司",
       "brand": "中国人保",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c2bf33d2969d61ce1cba958ba0fc7d0f176c41d77c97153d9238f1afba34245e.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3fHbye23oJKf1ZV6wN2pi6ld.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230120057349342045",
       "status": "open",
@@ -1664,7 +1993,7 @@
       ],
       "posted_at": "2026-12-05T12:36:59",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1193375,
@@ -1767,7 +2096,7 @@
       ],
       "posted_at": "2026-12-04T06:16:24",
       "first_seen_at": "2026-12-04T22:10:31.348964",
-      "last_seen_at": "2026-12-20T23:06:23.084323"
+      "last_seen_at": "2026-12-21T20:50:23.562990"
     },
     {
       "id": 1192700,
@@ -1816,105 +2145,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1192698,
-      "title": "高中地理教师",
-      "company": "河北雄安博奥高级中学有限公司",
-      "brand": "河北雄安博奥高级中学",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229944003049554780",
-      "status": "open",
-      "cities": [
-        "保定"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "保定"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "地理教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科及以上学历，专业对口；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 9000,
-      "skills": [
-        "现代化教学设备"
-      ],
-      "posted_at": "2026-12-03T16:00:00",
-      "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1192696,
-      "title": "高中化学教师",
-      "company": "河北雄安博奥高级中学有限公司",
-      "brand": "河北雄安博奥高级中学",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229944088848237393",
-      "status": "open",
-      "cities": [
-        "保定"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "保定"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "化学教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "化学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科以上学历：化学相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 9000,
-      "skills": [],
-      "posted_at": "2026-12-03T16:00:00",
-      "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1191742,
@@ -1975,7 +2206,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:05:21.239170",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1184258,
@@ -2033,7 +2264,7 @@
       ],
       "posted_at": "2026-12-03T02:14:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184265,
@@ -2085,7 +2316,7 @@
       "skills": [],
       "posted_at": "2026-12-03T02:13:48",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184268,
@@ -2141,7 +2372,7 @@
       ],
       "posted_at": "2026-12-03T02:13:23",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184272,
@@ -2197,7 +2428,7 @@
       ],
       "posted_at": "2026-12-03T02:12:25",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184274,
@@ -2256,109 +2487,7 @@
       ],
       "posted_at": "2026-12-03T02:12:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
-    },
-    {
-      "id": 1188615,
-      "title": "素养教师-26+27届",
-      "company": "北京学而思教育科技有限公司",
-      "brand": "北京学而思教育科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229769288511132222",
-      "status": "open",
-      "cities": [
-        "合肥"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "安徽",
-          "city": "合肥"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "素养教师-26+27届\n应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 12000,
-      "skills": [
-        "表达流畅"
-      ],
-      "posted_at": "2026-12-02T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1188554,
-      "title": "素养教师-26+27届【苏州】",
-      "company": "北京学而思教育科技有限公司",
-      "brand": "北京学而思教育科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3iJ4Oz3SU07f3cCLXd1cvUeD.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229768850843894428",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "小学教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "素养教师-26+27届【苏州】",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 10000,
-      "salary_max": 15000,
-      "skills": [],
-      "posted_at": "2026-12-02T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184180,
@@ -2411,7 +2540,7 @@
       ],
       "posted_at": "2026-12-02T09:26:55",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184183,
@@ -2464,7 +2593,7 @@
       ],
       "posted_at": "2026-12-02T09:25:48",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184199,
@@ -2517,7 +2646,7 @@
       ],
       "posted_at": "2026-12-02T09:24:49",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1188603,
@@ -2570,7 +2699,7 @@
       ],
       "posted_at": "2026-12-02T02:58:29",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188604,
@@ -2625,7 +2754,7 @@
       ],
       "posted_at": "2026-12-02T02:58:02",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188605,
@@ -2679,7 +2808,7 @@
       ],
       "posted_at": "2026-12-02T02:57:13",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1190634,
@@ -2761,7 +2890,7 @@
       ],
       "posted_at": "2026-12-01T04:05:52",
       "first_seen_at": "2026-12-03T18:55:08.677237",
-      "last_seen_at": "2026-12-20T21:54:26.963206"
+      "last_seen_at": "2026-12-21T20:19:02.614194"
     },
     {
       "id": 1186553,
@@ -2821,7 +2950,7 @@
       ],
       "posted_at": "2026-11-30T20:07:41.124000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-20T19:33:37.019328"
+      "last_seen_at": "2026-12-21T19:36:24.029797"
     },
     {
       "id": 1186542,
@@ -2880,7 +3009,7 @@
       ],
       "posted_at": "2026-11-30T20:07:41.124000",
       "first_seen_at": "2026-12-03T16:50:58.517172",
-      "last_seen_at": "2026-12-20T19:33:17.029744"
+      "last_seen_at": "2026-12-21T19:36:02.787849"
     },
     {
       "id": 1183083,
@@ -2931,7 +3060,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:39:01",
       "first_seen_at": "2026-11-30T21:31:22.391825",
-      "last_seen_at": "2026-12-20T19:55:51.662354"
+      "last_seen_at": "2026-12-21T19:22:52.386187"
     },
     {
       "id": 1188613,
@@ -2989,75 +3118,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1183176,
-      "title": "27校招-初中理科教研",
-      "company": "好未来",
-      "brand": "好未来",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tal/164593#/job/8737fb68-bf4f-4364-8d48-d7cedf360a06",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教育产品研发",
-      "category_l3": "课程设计",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "教育学",
-        "数学类",
-        "物理学类",
-        "化学"
-      ],
-      "graduation_requirement": "27校招-初中理科教研\n2027届本科及以上应届毕业生，数学、物理、化学、教育学等相关专业优先。",
-      "major_requirement": "2027届本科及以上应届毕业生，数学、物理、化学、教育学等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "初中数学、物理或化学核心知识及常见学习难点",
-        "逻辑分析、文字表达、题目分析和内容审校能力",
-        "办公AI软件"
-      ],
-      "posted_at": "2026-11-30T11:29:29",
-      "first_seen_at": "2026-11-30T21:37:49.345727",
-      "last_seen_at": "2026-12-20T21:54:26.963206"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1182429,
       "title": "学生管理岗（2701）",
       "company": "青岛远洋船员职业学院",
       "brand": "青岛远洋船员职业学院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -3126,7 +3194,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T20:41:56.060479",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1180357,
@@ -3175,7 +3243,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1180356,
@@ -3224,7 +3292,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1180355,
@@ -3273,7 +3341,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1180354,
@@ -3322,7 +3390,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1180353,
@@ -3371,7 +3439,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1176794,
@@ -3422,7 +3490,7 @@
       ],
       "posted_at": "2026-11-27T15:55:03",
       "first_seen_at": "2026-11-27T19:02:40.990648",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1178641,
@@ -3476,14 +3544,14 @@
       ],
       "posted_at": "2026-11-27T14:13:12",
       "first_seen_at": "2026-11-27T21:24:05.106567",
-      "last_seen_at": "2026-12-20T23:06:23.084323"
+      "last_seen_at": "2026-12-21T20:50:23.562990"
     },
     {
       "id": 1175373,
       "title": "课案设计与培训管理岗（2701）",
       "company": "青岛远洋船员职业学院",
       "brand": "青岛远洋船员职业学院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -3559,14 +3627,14 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:40:14.612014",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1175372,
       "title": "课案设计与培训管理岗（2702）",
       "company": "青岛远洋船员职业学院",
       "brand": "青岛远洋船员职业学院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -3642,7 +3710,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:40:14.612014",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1173076,
@@ -3698,7 +3766,7 @@
       ],
       "posted_at": "2026-11-25T11:22:06",
       "first_seen_at": "2026-11-25T21:53:37.951273",
-      "last_seen_at": "2026-12-20T21:44:19.905246"
+      "last_seen_at": "2026-12-21T21:48:22.737758"
     },
     {
       "id": 1169361,
@@ -3755,7 +3823,7 @@
       ],
       "posted_at": "2026-11-24T15:35:59",
       "first_seen_at": "2026-11-24T22:00:12.741911",
-      "last_seen_at": "2026-12-20T21:44:19.905246"
+      "last_seen_at": "2026-12-21T21:48:22.737758"
     },
     {
       "id": 1167101,
@@ -3810,7 +3878,7 @@
       ],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1167100,
@@ -3863,7 +3931,7 @@
       "skills": [],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1167098,
@@ -3918,7 +3986,7 @@
       ],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1167096,
@@ -3973,7 +4041,7 @@
       ],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1167095,
@@ -4024,7 +4092,7 @@
       "skills": [],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1167093,
@@ -4080,7 +4148,7 @@
       ],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1167090,
@@ -4131,7 +4199,7 @@
       "skills": [],
       "posted_at": "2026-11-24T10:49:49",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1167057,
@@ -4182,7 +4250,7 @@
       "skills": [],
       "posted_at": "2026-11-24T09:50:08",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1167059,
@@ -4233,7 +4301,7 @@
       "skills": [],
       "posted_at": "2026-11-24T09:45:01",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1167060,
@@ -4284,7 +4352,7 @@
       "skills": [],
       "posted_at": "2026-11-24T09:42:54",
       "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1166519,
