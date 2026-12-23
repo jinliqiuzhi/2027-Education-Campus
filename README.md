@@ -1,8 +1,8 @@
 # 2027 教育培训校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **79** 个，每天自动更新。
+最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **90** 个，每天自动更新。
 
-最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>79</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>90</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">
@@ -30,17 +30,33 @@
 
 ## 目录
 
-- [教师](#教师)（53）
-- [职业培训](#职业培训)（9）
+- [教师](#教师)（65）
+- [职业培训](#职业培训)（10）
 - [教育产品研发](#教育产品研发)（8）
-- [教育行政](#教育行政)（4）
-- [特长培训](#特长培训)（3）
+- [教育行政](#教育行政)（3）
+- [特长培训](#特长培训)（2）
 - [其他](#其他)（2）
 
 ## 教师
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **好未来教育** | **[广州/深圳-励步少儿英语教师（英语方向）](https://jinliqiuzhi.com/jobs/1220528.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 广州、深圳、北京 | 2026-12-22 | — |
+| **好未来集团** | **[广州/深圳-励步少儿英语教师（英语方向）](https://jinliqiuzhi.com/jobs/1221100.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 广州、深圳、北京 | 2026-12-22 | — |
+| **好未来教育** | **[高中数学班课教师-昆明分校-27校招](https://jinliqiuzhi.com/jobs/1220544.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 昆明 | 2026-12-22 | — |
+| **好未来** | **[中学学习教练(M)-昆明分校-27校招](https://jinliqiuzhi.com/jobs/1220543.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 昆明 | 2026-12-22 | — |
+| **好未来教育** | **[高中数学1对1教师-昆明分校-27校招](https://jinliqiuzhi.com/jobs/1220542.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 昆明 | 2026-12-22 | — |
+| ↳ | **[中学1对1学习教练(Ch)-昆明分校-27校招](https://jinliqiuzhi.com/jobs/1220541.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 昆明 | 2026-12-22 | — |
+| ↳ | **[人文创作教师(小高)-昆明分校-27校招](https://jinliqiuzhi.com/jobs/1220540.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 昆明 | 2026-12-22 | — |
+| **好未来** | **[高中化学班课教师-昆明分校-27校招](https://jinliqiuzhi.com/jobs/1220539.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 昆明 | 2026-12-22 | — |
+| ↳ | **[中学学习教练(Ch)-昆明分校-27校招](https://jinliqiuzhi.com/jobs/1220538.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 昆明 | 2026-12-22 | — |
+| ↳ | **[人文创作教师(小低)-昆明分校-27校招](https://jinliqiuzhi.com/jobs/1220536.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 昆明 | 2026-12-22 | — |
+| ↳ | **[中学学习教练(Ph)-昆明分校-27校招](https://jinliqiuzhi.com/jobs/1220534.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 昆明 | 2026-12-22 | — |
+| **北京学而思教育科技** | **[学而思高端计划—英语教师—总部岗位](https://jinliqiuzhi.com/jobs/1220573.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 北京 | 2026-12-22 | — |
+| **成都新东方学校** | **[成都-中学智慧学习教师（清北专项）(J68774)](https://jinliqiuzhi.com/jobs/1220173.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 成都 | 2026-12-22 | — |
+| ↳ | **[成都-高中班课教师（清北专项）(J68773)](https://jinliqiuzhi.com/jobs/1220174.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 成都 | 2026-12-22 | — |
+| **好未来集团** | **[中学学习教练（E）](https://jinliqiuzhi.com/jobs/1221101.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 广州 | 2026-12-22 | — |
+| **重庆新东方教育培训学校** | **[教学管培生](https://jinliqiuzhi.com/jobs/1220700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 重庆 | 2026-12-22 | — |
 | **河北雄安博奥高级中学** | **[高中数学教师](https://jinliqiuzhi.com/jobs/1218869.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | — | 2026-12-21 | — |
 | ↳ | **[高中物理教师](https://jinliqiuzhi.com/jobs/1218870.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | — | 2026-12-21 | — |
 | ↳ | **[高中语文教师](https://jinliqiuzhi.com/jobs/1218872.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 保定 | 2026-12-21 | — |
@@ -60,8 +76,6 @@
 | **河北阳光教育科技集团** | **[小学各科目老师](https://jinliqiuzhi.com/jobs/1202789.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 石家庄 | 2026-12-10 | — |
 | ↳ | **[初高中各科目老师](https://jinliqiuzhi.com/jobs/1202788.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 石家庄 | 2026-12-10 | — |
 | **上海海事职业技术学院** | **[心理教师（2027）](https://jinliqiuzhi.com/jobs/1198776.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 上海 | 2026-12-09 | — |
-| **好未来** | **[北京-励步国际素养教师（英语方向）](https://jinliqiuzhi.com/jobs/1197594.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 北京、上海、南京 | 2026-12-08 | — |
-| **好未来集团** | **[北京-励步国际素养教师（英语方向）](https://jinliqiuzhi.com/jobs/1196258.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 北京、上海、南京 | 2026-12-07 | — |
 | **作业帮** | **[雪球-佛山-英语主讲](https://jinliqiuzhi.com/jobs/1193719.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 佛山 | 2026-12-04 | — |
 | **河北雄安博奥高级中学** | **[高中历史教师](https://jinliqiuzhi.com/jobs/1192700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 保定 | 2026-12-04 | — |
 | **上海海事职业技术学院** | **[基础课教师（2027）](https://jinliqiuzhi.com/jobs/1191742.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 上海 | 2026-12-04 | — |
@@ -75,7 +89,6 @@
 | **浙江横店影视职业学院** | **[体育教师](https://jinliqiuzhi.com/jobs/1188603.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 金华 | 2026-12-02 | — |
 | ↳ | **[计算机教师](https://jinliqiuzhi.com/jobs/1188604.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 金华 | 2026-12-02 | — |
 | ↳ | **[舞台艺术设计与制作教师](https://jinliqiuzhi.com/jobs/1188605.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 金华 | 2026-12-02 | — |
-| **好未来教育** | **[北京/广州/深圳-少儿英语老师](https://jinliqiuzhi.com/jobs/1190634.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 北京、上海、南京 | 2026-12-01 | — |
 | **高途** | **[27届H业务线校招-精品班学部-学科二讲](https://jinliqiuzhi.com/jobs/1183083.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 成都 | 2026-12-01 | — |
 | **保定市宏利佳高级中学** | **[高中语文教师](https://jinliqiuzhi.com/jobs/1180357.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 保定 | 2026-11-30 | — |
 | ↳ | **[高中数学教师](https://jinliqiuzhi.com/jobs/1180356.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 保定 | 2026-11-30 | — |
@@ -93,12 +106,12 @@
 | **潍坊新东方学校** | **[潍坊-分级阅读教师-27校招(J68247)](https://jinliqiuzhi.com/jobs/1167057.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 潍坊 | 2026-11-24 | — |
 | ↳ | **[潍坊-数独教师-27校招(J68246)](https://jinliqiuzhi.com/jobs/1167059.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 潍坊 | 2026-11-24 | — |
 | **新东方** | **[潍坊-博文素养教师-27校招(J68245)](https://jinliqiuzhi.com/jobs/1167060.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 潍坊 | 2026-11-24 | — |
-| **卓越教育集团** | **[*27 届校招-广州高中教师（数物化英）](https://jinliqiuzhi.com/jobs/1166519.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 广州 | 2026-11-23 | — |
 
 ## 职业培训
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **南通中远海运川崎船舶工程** | **[安全教育岗](https://jinliqiuzhi.com/jobs/1219646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 南通 | 2026-12-22 | — |
 | **富德生命人寿** | **[2026年校园招聘-培训讲师岗（潍坊）](https://jinliqiuzhi.com/jobs/1212357.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 潍坊 | 2026-12-16 | — |
 | **中国人保** | **[人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（成安县支公司）(J81071)](https://jinliqiuzhi.com/jobs/1205752.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 邯郸 | 2026-12-10 | — |
 | **人保寿险公司** | **[人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（昌黎县支公司）(J81073)](https://jinliqiuzhi.com/jobs/1205754.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 秦皇岛 | 2026-12-10 | — |
@@ -127,7 +140,6 @@
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **核桃编程** | **[西安趣味C++校园招聘(J17193)](https://jinliqiuzhi.com/jobs/1216588.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 西安 | 2026-12-18 | — |
-| **好未来集团** | **[镇江分校-教务](https://jinliqiuzhi.com/jobs/1193375.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 镇江 | 2026-12-04 | — |
 | **青岛远洋船员职业学院** | **[学生管理岗（2701）](https://jinliqiuzhi.com/jobs/1182429.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 青岛 | 2026-11-30 | — |
 | **青岛新东方学校** | **[青岛学校-助教(J68333)](https://jinliqiuzhi.com/jobs/1176794.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 青岛 | 2026-11-27 | — |
 
@@ -135,7 +147,6 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **北京学而思教育科技** | **[人工智能/机器人乐高教师—接收24-27届](https://jinliqiuzhi.com/jobs/1200875.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E7%89%B9%E9%95%BF%E5%9F%B9%E8%AE%AD)** | 上海 | 2026-12-09 | — |
 | **作业帮** | **[编程主讲（C++方向）-27秋招](https://jinliqiuzhi.com/jobs/1198630.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E7%89%B9%E9%95%BF%E5%9F%B9%E8%AE%AD)** | 北京 | 2026-12-08 | — |
 | **苏州新东方学校** | **[苏州-故事表演教师【2027届】(J68468)](https://jinliqiuzhi.com/jobs/1184183.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E7%89%B9%E9%95%BF%E5%9F%B9%E8%AE%AD)** | 苏州 | 2026-12-02 | — |
 
