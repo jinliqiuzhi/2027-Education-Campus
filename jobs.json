@@ -1,7 +1,159 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
+    {
+      "id": 1223088,
+      "title": "语文教师",
+      "company": "海南微城未来教育学校",
+      "brand": "海南微城未来教育学校",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ppA8UC3AjD1A2Et3zHMyG.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232690067615778962",
+      "status": "open",
+      "cities": [
+        "澄迈"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "澄迈"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "语文教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 12000,
+      "salary_max": 14000,
+      "skills": [
+        "跨学科教学",
+        "创新教学模式",
+        "与家长沟通"
+      ],
+      "posted_at": "2026-12-23T00:11:08",
+      "first_seen_at": "2026-12-23T20:54:23.574397",
+      "last_seen_at": "2026-12-23T20:59:14.383213"
+    },
+    {
+      "id": 1223090,
+      "title": "英语教师",
+      "company": "海南微城未来教育学校",
+      "brand": "海南微城未来教育学校",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ppA8UC3AjD1A2Et3zHMyG.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232689808860776847",
+      "status": "open",
+      "cities": [
+        "澄迈"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "澄迈"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "英语教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 12000,
+      "salary_max": 15000,
+      "skills": [
+        "跨学科教学",
+        "创新教学模式"
+      ],
+      "posted_at": "2026-12-22T16:00:00",
+      "first_seen_at": "2026-12-23T20:54:23.574397",
+      "last_seen_at": "2026-12-23T20:59:09.864078"
+    },
+    {
+      "id": 1223089,
+      "title": "物理教师",
+      "company": "海南微城未来教育学校",
+      "brand": "海南微城未来教育学校",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ppA8UC3AjD1A2Et3zHMyG.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232689962120645007",
+      "status": "open",
+      "cities": [
+        "澄迈"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "澄迈"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "物理教师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 12000,
+      "salary_max": 14000,
+      "skills": [
+        "跨学科教学",
+        "创新教学模式",
+        "与家长沟通"
+      ],
+      "posted_at": "2026-12-22T16:00:00",
+      "first_seen_at": "2026-12-23T20:54:23.574397",
+      "last_seen_at": "2026-12-23T20:59:19.732064"
+    },
     {
       "id": 1220528,
       "title": "广州/深圳-励步少儿英语教师（英语方向）",
@@ -79,7 +231,7 @@
       ],
       "posted_at": "2026-12-22T10:55:36",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:17:44.223715"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1221100,
@@ -157,7 +309,7 @@
       ],
       "posted_at": "2026-12-22T10:52:03",
       "first_seen_at": "2026-12-22T20:58:42.135616",
-      "last_seen_at": "2026-12-22T20:59:21.478328"
+      "last_seen_at": "2026-12-23T21:08:25.636738"
     },
     {
       "id": 1220544,
@@ -212,7 +364,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:16:14.972259"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1220543,
@@ -268,7 +420,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:16:13.202541"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1220542,
@@ -322,7 +474,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:16:13.903768"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1220541,
@@ -378,7 +530,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:16:18.225752"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1220540,
@@ -432,7 +584,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:16:26.151505"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1220539,
@@ -486,7 +638,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:16:14.104887"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1220538,
@@ -542,7 +694,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:16:17.656179"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1220536,
@@ -596,7 +748,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:17:27.278387"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1220534,
@@ -653,7 +805,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-22T20:17:11.859887"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1220573,
@@ -711,7 +863,7 @@
       ],
       "posted_at": "2026-12-22T08:12:26",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-22T20:20:24.939716"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1220173,
@@ -760,7 +912,7 @@
       "skills": [],
       "posted_at": "2026-12-22T07:25:36",
       "first_seen_at": "2026-12-22T19:33:51.354115",
-      "last_seen_at": "2026-12-22T19:35:23.804704"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1220174,
@@ -809,11 +961,67 @@
       "skills": [],
       "posted_at": "2026-12-22T07:23:28",
       "first_seen_at": "2026-12-22T19:33:51.354115",
-      "last_seen_at": "2026-12-22T19:35:25.110499"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
+    },
+    {
+      "id": 1220967,
+      "title": "中学学习教练（E）-广州分校-27校招",
+      "company": "北京世纪好未来教育科技有限公司",
+      "brand": "北京世纪好未来教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/169887#/job/0c5b6d23-83d2-4c78-a2b7-1619d0990cbe",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "托管老师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "中学学习教练（E）-广州分校-27校招",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15,
+      "salary_max": 18,
+      "skills": [
+        "中学数学科目知识功底扎实",
+        "沟通能力",
+        "表达",
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-22T07:12:21",
+      "first_seen_at": "2026-12-22T20:48:06.704504",
+      "last_seen_at": "2026-12-23T21:17:15.268851"
     },
     {
       "id": 1221101,
-      "title": "中学学习教练（E）",
+      "title": "中学学习教练（E）-广州分校-27校招",
       "company": "好未来集团",
       "brand": "好未来集团",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
@@ -843,27 +1051,28 @@
         "教育/科研"
       ],
       "majors": [],
-      "graduation_requirement": null,
+      "graduation_requirement": "中学学习教练（E）-广州分校-27校招",
       "major_requirement": null,
       "major_status": "unknown",
       "overseas_students": null,
       "experience_level": "fresh",
       "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
+      "graduation_years": [
+        2027
+      ],
       "accepts_fresh_grad": true,
       "deadline": null,
       "internship": null,
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "中学数学科目知识",
+        "中学数学科目知识功底",
         "沟通能力",
-        "表达",
         "普通话标准"
       ],
       "posted_at": "2026-12-22T06:44:01",
       "first_seen_at": "2026-12-22T20:58:42.135616",
-      "last_seen_at": "2026-12-22T20:59:31.837526"
+      "last_seen_at": "2026-12-23T21:17:23.373728"
     },
     {
       "id": 1220700,
@@ -913,7 +1122,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-22T20:25:39.512225"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1219646,
@@ -963,7 +1172,7 @@
       "skills": [],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:05:27.716726",
-      "last_seen_at": "2026-12-22T19:06:52.910353"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1218869,
@@ -1005,7 +1214,7 @@
       ],
       "posted_at": "2026-12-21T00:11:33",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1218870,
@@ -1046,7 +1255,7 @@
       ],
       "posted_at": "2026-12-21T00:10:59",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1218872,
@@ -1095,7 +1304,7 @@
       ],
       "posted_at": "2026-12-21T00:09:44",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1219039,
@@ -1144,7 +1353,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1218871,
@@ -1197,7 +1406,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1219052,
@@ -1244,7 +1453,7 @@
       "skills": [],
       "posted_at": "2026-12-19T03:06:48",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1216588,
@@ -1302,7 +1511,7 @@
       "skills": [],
       "posted_at": "2026-12-18T09:11:22",
       "first_seen_at": "2026-12-18T21:26:40.153431",
-      "last_seen_at": "2026-12-22T21:30:54.114053"
+      "last_seen_at": "2026-12-23T21:38:14.539526"
     },
     {
       "id": 1216252,
@@ -1364,11 +1573,11 @@
       ],
       "posted_at": "2026-12-18T07:23:36",
       "first_seen_at": "2026-12-18T20:54:46.633541",
-      "last_seen_at": "2026-12-22T21:10:48.353618"
+      "last_seen_at": "2026-12-23T21:18:48.003234"
     },
     {
       "id": 1215201,
-      "title": "苏州-高中个性化化学教师【27届】(J68737)",
+      "title": "苏州-个性化化学教师【27届】(J68737)",
       "company": "苏州新东方学校",
       "brand": "苏州新东方学校",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
@@ -1398,8 +1607,8 @@
         "教育/科研"
       ],
       "majors": [],
-      "graduation_requirement": "苏州-高中个性化化学教师【27届】(J68737)\n2027届，本科及以上学历，专业不限。",
-      "major_requirement": "专业不限。\n理工科相关专业可优先；",
+      "graduation_requirement": "苏州-个性化化学教师【27届】(J68737)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "2027届，本科及以上学历，专业不限。理工科相关专业可优先；",
       "major_status": "unrestricted",
       "overseas_students": null,
       "experience_level": "fresh",
@@ -1417,11 +1626,11 @@
       ],
       "posted_at": "2026-12-18T07:17:09",
       "first_seen_at": "2026-12-18T19:07:23.724051",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T20:28:32.006540"
     },
     {
       "id": 1215202,
-      "title": "苏州—高中物理班课教师【27届】(J68736)",
+      "title": "苏州—物理班课教师【27届】(J68736)",
       "company": "苏州新东方学校",
       "brand": "苏州新东方学校",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
@@ -1451,8 +1660,8 @@
         "教育/科研"
       ],
       "majors": [],
-      "graduation_requirement": "苏州—高中物理班课教师【27届】(J68736)\n2027届，本科及以上学历，专业不限。",
-      "major_requirement": "专业不限。相关专业可优先；",
+      "graduation_requirement": "苏州—物理班课教师【27届】(J68736)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "2027届，本科及以上学历，专业不限。\n相关专业可优先；",
       "major_status": "unrestricted",
       "overseas_students": null,
       "experience_level": "fresh",
@@ -1463,15 +1672,16 @@
       "accepts_fresh_grad": true,
       "deadline": null,
       "internship": null,
-      "salary_min": null,
-      "salary_max": null,
+      "salary_min": 15000,
+      "salary_max": 25000,
       "skills": [
         "普通话标准",
-        "表达能力强"
+        "表达能力强",
+        "沟通"
       ],
       "posted_at": "2026-12-18T07:13:48",
       "first_seen_at": "2026-12-18T19:07:23.724051",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T20:27:39.173116"
     },
     {
       "id": 1218918,
@@ -1523,7 +1733,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:26:16",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1218919,
@@ -1572,7 +1782,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:24:34",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1215451,
@@ -1626,7 +1836,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-22T19:24:50.996425"
+      "last_seen_at": "2026-12-23T19:24:58.531426"
     },
     {
       "id": 1215365,
@@ -1680,11 +1890,66 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-22T19:21:46.044380"
+      "last_seen_at": "2026-12-23T19:21:41.571843"
+    },
+    {
+      "id": 1214603,
+      "title": "中学1V1学习教练（C）-广州分校-27校招",
+      "company": "北京世纪好未来教育科技有限公司",
+      "brand": "北京世纪好未来教育科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/169887#/job/6c2438e6-493f-4a57-85ad-c07ac73eae6e",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "托管老师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "中学1V1学习教练（C）-广州分校-27校招",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10,
+      "salary_max": 12,
+      "skills": [
+        "中学语文科目知识功底",
+        "沟通能力",
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-17T09:46:19",
+      "first_seen_at": "2026-12-17T20:44:01.443262",
+      "last_seen_at": "2026-12-23T21:18:09.356021"
     },
     {
       "id": 1214390,
-      "title": "中学1V1学习教练（C）",
+      "title": "中学1V1学习教练（C）-广州分校-27校招",
       "company": "好未来集团",
       "brand": "好未来集团",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
@@ -1714,27 +1979,29 @@
         "教育/科研"
       ],
       "majors": [],
-      "graduation_requirement": null,
+      "graduation_requirement": "中学1V1学习教练（C）-广州分校-27校招",
       "major_requirement": null,
       "major_status": "unknown",
       "overseas_students": null,
       "experience_level": "fresh",
       "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
+      "graduation_years": [
+        2027
+      ],
       "accepts_fresh_grad": true,
       "deadline": null,
       "internship": null,
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "中学语文科目知识功底",
+        "中学语文科目知识",
         "沟通能力",
         "表达",
         "普通话标准"
       ],
       "posted_at": "2026-12-17T09:44:01",
       "first_seen_at": "2026-12-17T20:11:07.014024",
-      "last_seen_at": "2026-12-22T20:58:42.135616"
+      "last_seen_at": "2026-12-23T21:18:12.241100"
     },
     {
       "id": 1218961,
@@ -1783,7 +2050,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1212213,
@@ -1842,7 +2109,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1212357,
@@ -1891,7 +2158,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:45:38",
       "first_seen_at": "2026-12-16T20:42:37.569997",
-      "last_seen_at": "2026-12-22T20:48:15.799956"
+      "last_seen_at": "2026-12-23T20:43:09.720374"
     },
     {
       "id": 1214998,
@@ -2047,7 +2314,7 @@
       ],
       "posted_at": "2026-12-14T09:24:54",
       "first_seen_at": "2026-12-14T20:26:56.787083",
-      "last_seen_at": "2026-12-22T20:15:06.046190"
+      "last_seen_at": "2026-12-23T20:09:01.588833"
     },
     {
       "id": 1207701,
@@ -2104,7 +2371,7 @@
       ],
       "posted_at": "2026-12-14T09:24:02",
       "first_seen_at": "2026-12-14T21:00:39.024118",
-      "last_seen_at": "2026-12-22T20:58:42.135616"
+      "last_seen_at": "2026-12-23T21:08:25.636738"
     },
     {
       "id": 1207931,
@@ -2161,7 +2428,7 @@
       ],
       "posted_at": "2026-12-14T08:29:17",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1202830,
@@ -2229,7 +2496,7 @@
       ],
       "posted_at": "2026-12-10T06:38:24",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1205752,
@@ -2290,7 +2557,7 @@
       ],
       "posted_at": "2026-12-10T01:41:02",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-22T21:42:22.644368"
+      "last_seen_at": "2026-12-23T21:44:22.177900"
     },
     {
       "id": 1205754,
@@ -2352,7 +2619,7 @@
       ],
       "posted_at": "2026-12-10T01:39:43",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-22T21:42:22.644368"
+      "last_seen_at": "2026-12-23T21:44:22.177900"
     },
     {
       "id": 1205755,
@@ -2413,7 +2680,7 @@
       ],
       "posted_at": "2026-12-10T01:39:10",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-22T21:42:22.644368"
+      "last_seen_at": "2026-12-23T21:44:22.177900"
     },
     {
       "id": 1202934,
@@ -2469,7 +2736,7 @@
       ],
       "posted_at": "2026-12-10T00:46:56",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1202789,
@@ -2516,7 +2783,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1202788,
@@ -2565,7 +2832,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1198776,
@@ -2623,7 +2890,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:05:22.289758",
-      "last_seen_at": "2026-12-22T19:05:27.716726"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1198630,
@@ -2681,7 +2948,7 @@
       ],
       "posted_at": "2026-12-08T02:30:28",
       "first_seen_at": "2026-12-08T21:16:38.983444",
-      "last_seen_at": "2026-12-22T21:19:03.884272"
+      "last_seen_at": "2026-12-23T21:12:51.758957"
     },
     {
       "id": 1195989,
@@ -2736,7 +3003,7 @@
       ],
       "posted_at": "2026-12-05T12:36:59",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1193719,
@@ -2790,7 +3057,7 @@
       ],
       "posted_at": "2026-12-04T06:16:24",
       "first_seen_at": "2026-12-04T22:10:31.348964",
-      "last_seen_at": "2026-12-22T20:44:22.549964"
+      "last_seen_at": "2026-12-23T20:34:22.850241"
     },
     {
       "id": 1192700,
@@ -2839,7 +3106,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1191742,
@@ -2900,7 +3167,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:05:21.239170",
-      "last_seen_at": "2026-12-22T19:05:27.716726"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1184258,
@@ -2958,7 +3225,7 @@
       ],
       "posted_at": "2026-12-03T02:14:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1184265,
@@ -3010,7 +3277,7 @@
       "skills": [],
       "posted_at": "2026-12-03T02:13:48",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1184268,
@@ -3066,7 +3333,7 @@
       ],
       "posted_at": "2026-12-03T02:13:23",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1184272,
@@ -3122,7 +3389,7 @@
       ],
       "posted_at": "2026-12-03T02:12:25",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1184274,
@@ -3181,11 +3448,11 @@
       ],
       "posted_at": "2026-12-03T02:12:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1184180,
-      "title": "苏州—高中英语班课教师【27届】(J68469)",
+      "title": "苏州—英语班课教师【27届】(J68469)",
       "company": "苏州新东方学校",
       "brand": "苏州新东方学校",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
@@ -3215,8 +3482,8 @@
         "教育/科研"
       ],
       "majors": [],
-      "graduation_requirement": "苏州—高中英语班课教师【27届】(J68469)\n2027届，本科及以上学历，专业不限。",
-      "major_requirement": "2027届，本科及以上学历，专业不限。\n相关专业可优先；",
+      "graduation_requirement": "苏州—英语班课教师【27届】(J68469)\n2027届，本科及以上学历，专业不限。",
+      "major_requirement": "2027届，本科及以上学历，专业不限。相关专业可优先；",
       "major_status": "unrestricted",
       "overseas_students": null,
       "experience_level": "fresh",
@@ -3230,11 +3497,12 @@
       "salary_min": 15000,
       "salary_max": 25000,
       "skills": [
-        "普通话标准"
+        "普通话标准",
+        "表达能力"
       ],
       "posted_at": "2026-12-02T09:26:55",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T21:26:57.366305"
     },
     {
       "id": 1184183,
@@ -3287,7 +3555,7 @@
       ],
       "posted_at": "2026-12-02T09:25:48",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1184199,
@@ -3340,7 +3608,7 @@
       ],
       "posted_at": "2026-12-02T09:24:49",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1188603,
@@ -3393,7 +3661,7 @@
       ],
       "posted_at": "2026-12-02T02:58:29",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1188604,
@@ -3448,7 +3716,7 @@
       ],
       "posted_at": "2026-12-02T02:58:02",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1188605,
@@ -3502,7 +3770,7 @@
       ],
       "posted_at": "2026-12-02T02:57:13",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1186553,
@@ -3562,7 +3830,7 @@
       ],
       "posted_at": "2026-11-30T20:07:41.124000",
       "first_seen_at": "2026-12-03T16:51:23.930747",
-      "last_seen_at": "2026-12-22T19:36:20.769820"
+      "last_seen_at": "2026-12-23T19:36:26.509855"
     },
     {
       "id": 1186542,
@@ -3621,7 +3889,7 @@
       ],
       "posted_at": "2026-11-30T20:07:41.124000",
       "first_seen_at": "2026-12-03T16:50:58.517172",
-      "last_seen_at": "2026-12-22T19:35:59.953670"
+      "last_seen_at": "2026-12-23T19:36:05.064193"
     },
     {
       "id": 1183083,
@@ -3672,7 +3940,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:39:01",
       "first_seen_at": "2026-11-30T21:31:22.391825",
-      "last_seen_at": "2026-12-22T19:21:05.808183"
+      "last_seen_at": "2026-12-23T19:20:17.349640"
     },
     {
       "id": 1188613,
@@ -3730,7 +3998,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1182429,
@@ -3806,7 +4074,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T20:41:56.060479",
-      "last_seen_at": "2026-12-22T19:05:27.716726"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1180357,
@@ -3855,7 +4123,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1180356,
@@ -3904,7 +4172,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1180355,
@@ -3953,7 +4221,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1180354,
@@ -4002,7 +4270,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1180353,
@@ -4051,7 +4319,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1176794,
@@ -4102,7 +4370,7 @@
       ],
       "posted_at": "2026-11-27T15:55:03",
       "first_seen_at": "2026-11-27T19:02:40.990648",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1178641,
@@ -4156,7 +4424,7 @@
       ],
       "posted_at": "2026-11-27T14:13:12",
       "first_seen_at": "2026-11-27T21:24:05.106567",
-      "last_seen_at": "2026-12-22T20:44:22.549964"
+      "last_seen_at": "2026-12-23T20:34:22.850241"
     },
     {
       "id": 1175373,
@@ -4239,7 +4507,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:40:14.612014",
-      "last_seen_at": "2026-12-22T19:05:27.716726"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1175372,
@@ -4322,7 +4590,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:40:14.612014",
-      "last_seen_at": "2026-12-22T19:05:27.716726"
+      "last_seen_at": "2026-12-23T19:06:46.863102"
     },
     {
       "id": 1173076,
@@ -4378,593 +4646,7 @@
       ],
       "posted_at": "2026-11-25T11:22:06",
       "first_seen_at": "2026-11-25T21:53:37.951273",
-      "last_seen_at": "2026-12-22T21:42:22.644368"
-    },
-    {
-      "id": 1169361,
-      "title": "人保寿险-黑龙江省分公司-综合类-哈尔滨银保部督训管理岗-2027单独聘用(J81013)",
-      "company": "人保寿险黑龙江省分公司",
-      "brand": "人保寿险黑龙江省分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://picc.zhiye.com/social/detail?jobAdId=1d8ff7f7-767a-4278-9b0b-b92fb3424d7c",
-      "status": "open",
-      "cities": [
-        "哈尔滨"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "黑龙江",
-          "city": "哈尔滨"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "职业培训",
-      "category_l3": "培训师",
-      "education_min": null,
-      "years_min": 2,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "人保寿险-黑龙江省分公司-综合类-哈尔滨银保部督训管理岗-2027单独聘用(J81013)",
-      "major_requirement": "7.具有大学本科及以上学历,专业不限",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unknown",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各类办公软件",
-        "相关法律法规和监管文件",
-        "基本政策和监管机构的相关要求",
-        "公司的管理制度和流程"
-      ],
-      "posted_at": "2026-11-24T15:35:59",
-      "first_seen_at": "2026-11-24T22:00:12.741911",
-      "last_seen_at": "2026-12-22T21:42:22.644368"
-    },
-    {
-      "id": 1167101,
-      "title": "【长沙27届校招】高中班课化学教师(J68241)",
-      "company": "长沙新东方学校",
-      "brand": "长沙新东方学校",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=470ee31e-1eda-48a3-9259-27586a982813",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "化学教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "化学"
-      ],
-      "graduation_requirement": "【长沙27届校招】高中班课化学教师(J68241)",
-      "major_requirement": "本科及以上学历，学科相关专业，985、211院校优先；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "表达能力"
-      ],
-      "posted_at": "2026-11-24T10:49:49",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
-    },
-    {
-      "id": 1167100,
-      "title": "【长沙27届校招】高中班课数学教师(J68239)",
-      "company": "长沙新东方学校",
-      "brand": "长沙新东方学校",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=9a51b609-dbed-4705-83a7-7fcfeea50e06",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "数学教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "理学"
-      ],
-      "graduation_requirement": "【长沙27届校招】高中班课数学教师(J68239)",
-      "major_requirement": "本科及以上学历，学科相关专业，985、211院校优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T10:49:49",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
-    },
-    {
-      "id": 1167098,
-      "title": "【长沙27届校招】高中班课英语教师(J68238)",
-      "company": "长沙新东方学校",
-      "brand": "长沙新东方学校",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=83f7d9d9-94a8-48c7-84f3-1dc50ff96cc6",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "英语教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "英语"
-      ],
-      "graduation_requirement": "【长沙27届校招】高中班课英语教师(J68238)",
-      "major_requirement": "本科及以上学历，学科相关专业，985、211院校优先；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "教学方法"
-      ],
-      "posted_at": "2026-11-24T10:49:49",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
-    },
-    {
-      "id": 1167096,
-      "title": "【长沙27届校招】高中班课物理教师(J68237)",
-      "company": "长沙新东方学校",
-      "brand": "长沙新东方学校",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=1bf5d585-5de8-4213-9938-30417b170979",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "物理教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "理学"
-      ],
-      "graduation_requirement": "【长沙27届校招】高中班课物理教师(J68237)",
-      "major_requirement": "本科及以上学历，学科相关专业，985、211院校优先；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "教学方法"
-      ],
-      "posted_at": "2026-11-24T10:49:49",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
-    },
-    {
-      "id": 1167095,
-      "title": "【长沙27届校招】高中一对一物理教师(J68236)",
-      "company": "长沙新东方学校",
-      "brand": "长沙新东方学校",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=74069bc3-034a-4871-9fc9-4f11694c4473",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "物理教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "【长沙27届校招】高中一对一物理教师(J68236)",
-      "major_requirement": "相关专业毕业，成绩功底良好；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T10:49:49",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
-    },
-    {
-      "id": 1167093,
-      "title": "【长沙27届校招】智慧学习语文教师(J68233)",
-      "company": "新东方",
-      "brand": "新东方",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=563ddde4-f1f4-4b2c-bf2a-7b14d5533f4f",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "语文教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "【长沙27届校招】智慧学习语文教师(J68233)",
-      "major_requirement": "本科及以上学历，985、211院校及相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语表达能力",
-        "口语及普通话标准",
-        "青少心理",
-        "控场能力"
-      ],
-      "posted_at": "2026-11-24T10:49:49",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
-    },
-    {
-      "id": 1167090,
-      "title": "【长沙27届校招】高中一对一化学教师(J68230)",
-      "company": "新东方",
-      "brand": "新东方",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=5b09a9c4-0359-48cc-9ce5-9082f649e360",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "化学教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "【长沙27届校招】高中一对一化学教师(J68230)",
-      "major_requirement": "相关专业毕业，成绩功底良好；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T10:49:49",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
-    },
-    {
-      "id": 1167057,
-      "title": "潍坊-分级阅读教师-27校招(J68247)",
-      "company": "潍坊新东方学校",
-      "brand": "潍坊新东方学校",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=e2319b2e-f1b2-4f46-b01f-b6b6e7d3353e",
-      "status": "open",
-      "cities": [
-        "潍坊"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "潍坊"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "英语教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "潍坊-分级阅读教师-27校招(J68247)",
-      "major_requirement": "统招本科及以上学历，相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "可接受应届无经验，入职有统一培训",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 120000,
-      "salary_max": 150000,
-      "skills": [],
-      "posted_at": "2026-11-24T09:50:08",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
-    },
-    {
-      "id": 1167059,
-      "title": "潍坊-数独教师-27校招(J68246)",
-      "company": "潍坊新东方学校",
-      "brand": "潍坊新东方学校",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=93271c78-c4eb-4e39-8d7d-61847e1ce362",
-      "status": "open",
-      "cities": [
-        "潍坊"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "潍坊"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "数学教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "潍坊-数独教师-27校招(J68246)\n可接受应届无经验，入职有统一培训",
-      "major_requirement": "统招本科及以上学历，相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "可接受应届无经验，入职有统一培训",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 120000,
-      "salary_max": 150000,
-      "skills": [],
-      "posted_at": "2026-11-24T09:45:01",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
-    },
-    {
-      "id": 1167060,
-      "title": "潍坊-博文素养教师-27校招(J68245)",
-      "company": "新东方",
-      "brand": "新东方",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.xdf.cn/social/detail?jobAdId=527afec1-5b5b-4daf-a920-2348efca12ae",
-      "status": "open",
-      "cities": [
-        "潍坊"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "潍坊"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "语文教师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "潍坊-博文素养教师-27校招(J68245)",
-      "major_requirement": "统招本科及以上学历，相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "可接受应届无经验，入职有统一培训",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 120000,
-      "salary_max": 150000,
-      "skills": [],
-      "posted_at": "2026-11-24T09:42:54",
-      "first_seen_at": "2026-11-24T19:02:25.465686",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T21:44:22.177900"
     }
   ]
 }
