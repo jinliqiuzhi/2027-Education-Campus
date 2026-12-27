@@ -1,8 +1,8 @@
 # 2027 教育培训校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **82** 个，每天自动更新。
+最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **80** 个，每天自动更新。
 
-最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>82</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>80</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">
@@ -30,10 +30,10 @@
 
 ## 目录
 
-- [教师](#教师)（60）
+- [教师](#教师)（59）
 - [职业培训](#职业培训)（9）
 - [教育产品研发](#教育产品研发)（6）
-- [教育行政](#教育行政)（3）
+- [教育行政](#教育行政)（2）
 - [特长培训](#特长培训)（2）
 - [其他](#其他)（2）
 
@@ -100,7 +100,6 @@
 | ↳ | **[舞台艺术设计与制作教师](https://jinliqiuzhi.com/jobs/1188605.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 金华 | 2026-12-02 | — |
 | **高途** | **[27届H业务线校招-精品班学部-学科二讲](https://jinliqiuzhi.com/jobs/1183083.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 成都 | 2026-12-01 | — |
 | **保定市宏利佳高级中学** | **[高中历史教师](https://jinliqiuzhi.com/jobs/1180349.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 保定 | 2026-11-30 | — |
-| **作业帮** | **[雪球-深圳-数学主讲](https://jinliqiuzhi.com/jobs/1178641.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 深圳 | 2026-11-27 | — |
 
 ## 职业培训
 
@@ -133,7 +132,6 @@
 |---|---|---|---|---|
 | **核桃编程** | **[西安趣味C++校园招聘(J17193)](https://jinliqiuzhi.com/jobs/1216588.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 西安 | 2026-12-18 | — |
 | **青岛远洋船员职业学院** | **[学生管理岗（2701）](https://jinliqiuzhi.com/jobs/1182429.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 青岛 | 2026-11-30 | — |
-| **青岛新东方学校** | **[青岛学校-助教(J68333)](https://jinliqiuzhi.com/jobs/1176794.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 青岛 | 2026-11-27 | — |
 
 ## 特长培训
 
