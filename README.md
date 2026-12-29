@@ -1,8 +1,8 @@
 # 2027 教育培训校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **80** 个，每天自动更新。
+最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **82** 个，每天自动更新。
 
-最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>80</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>82</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [教师](#教师)（59）
-- [职业培训](#职业培训)（9）
+- [教师](#教师)（60）
+- [职业培训](#职业培训)（10）
 - [教育产品研发](#教育产品研发)（6）
 - [教育行政](#教育行政)（2）
 - [特长培训](#特长培训)（2）
@@ -41,6 +41,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **新东方** | **[北京-国际青少英语教师(J68839)](https://jinliqiuzhi.com/jobs/1227821.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 北京 | 2026-12-28 | — |
+| ↳ | **[北京-国际青少英语教师(J68836)](https://jinliqiuzhi.com/jobs/1227822.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 北京 | 2026-12-28 | — |
 | **东软睿新集团** | **[大学物理教师(002266)](https://jinliqiuzhi.com/jobs/1225755.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 大连 | 2026-12-25 | — |
 | **上海长宁区乐读线上教育培训学校** | **[初中老师](https://jinliqiuzhi.com/jobs/1224894.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 西安 | 2026-12-24 | — |
 | **潍柴动力** | **[I-新能源专业教师类（潍柴大学）(J12746)](https://jinliqiuzhi.com/jobs/1225159.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 潍坊 | 2026-12-24 | — |
@@ -99,12 +101,12 @@
 | ↳ | **[计算机教师](https://jinliqiuzhi.com/jobs/1188604.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 金华 | 2026-12-02 | — |
 | ↳ | **[舞台艺术设计与制作教师](https://jinliqiuzhi.com/jobs/1188605.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 金华 | 2026-12-02 | — |
 | **高途** | **[27届H业务线校招-精品班学部-学科二讲](https://jinliqiuzhi.com/jobs/1183083.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 成都 | 2026-12-01 | — |
-| **保定市宏利佳高级中学** | **[高中历史教师](https://jinliqiuzhi.com/jobs/1180349.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 保定 | 2026-11-30 | — |
 
 ## 职业培训
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **泰康人寿保险有限责任公司海南分公司** | **[2027届校园招聘-海口-银行保险部-培训管理岗](https://jinliqiuzhi.com/jobs/1228691.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 海口 | 2026-12-28 | — |
 | **人保寿险甘肃省分公司** | **[人保寿险-甘肃分公司-综合类-队伍培训岗-2027届校招（省分本部）(J81180)](https://jinliqiuzhi.com/jobs/1225078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 兰州 | 2026-12-24 | — |
 | **南通中远海运川崎船舶工程** | **[安全教育岗](https://jinliqiuzhi.com/jobs/1219646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 南通 | 2026-12-22 | — |
 | **富德生命人寿** | **[2026年校园招聘-培训讲师岗（潍坊）](https://jinliqiuzhi.com/jobs/1212357.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 潍坊 | 2026-12-16 | — |
