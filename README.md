@@ -1,8 +1,8 @@
 # 2027 教育培训校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **82** 个，每天自动更新。
+最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **74** 个，每天自动更新。
 
-最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>82</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>74</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">
@@ -30,11 +30,11 @@
 
 ## 目录
 
-- [教师](#教师)（60）
-- [职业培训](#职业培训)（10）
+- [教师](#教师)（57）
+- [职业培训](#职业培训)（6）
 - [教育产品研发](#教育产品研发)（6）
-- [教育行政](#教育行政)（2）
 - [特长培训](#特长培训)（2）
+- [教育行政](#教育行政)（1）
 - [其他](#其他)（2）
 
 ## 教师
@@ -48,8 +48,6 @@
 | **潍柴动力** | **[I-新能源专业教师类（潍柴大学）(J12746)](https://jinliqiuzhi.com/jobs/1225159.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 潍坊 | 2026-12-24 | — |
 | **北京新东方扬州外国语学校** | **[高中数学教师（接受应届）(J68805)](https://jinliqiuzhi.com/jobs/1224116.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 扬州 | 2026-12-24 | — |
 | ↳ | **[高中物理教师（接受应届）(J68803)](https://jinliqiuzhi.com/jobs/1224117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 扬州 | 2026-12-24 | — |
-| **有道领世** | **[线上1对1专职（高中物理-27届）](https://jinliqiuzhi.com/jobs/1224285.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 沈阳 | 2026-12-24 | — |
-| ↳ | **[线上1对1专职（高中数学-27届）](https://jinliqiuzhi.com/jobs/1224286.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 沈阳 | 2026-12-24 | — |
 | **东软睿新集团** | **[数字艺术类教师(002258)](https://jinliqiuzhi.com/jobs/1223919.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 成都 | 2026-12-24 | — |
 | **海南微城未来教育学校** | **[语文教师](https://jinliqiuzhi.com/jobs/1223088.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 澄迈 | 2026-12-23 | — |
 | ↳ | **[英语教师](https://jinliqiuzhi.com/jobs/1223090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 澄迈 | 2026-12-23 | — |
@@ -100,7 +98,6 @@
 | **浙江横店影视职业学院** | **[体育教师](https://jinliqiuzhi.com/jobs/1188603.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 金华 | 2026-12-02 | — |
 | ↳ | **[计算机教师](https://jinliqiuzhi.com/jobs/1188604.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 金华 | 2026-12-02 | — |
 | ↳ | **[舞台艺术设计与制作教师](https://jinliqiuzhi.com/jobs/1188605.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 金华 | 2026-12-02 | — |
-| **高途** | **[27届H业务线校招-精品班学部-学科二讲](https://jinliqiuzhi.com/jobs/1183083.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 成都 | 2026-12-01 | — |
 
 ## 职业培训
 
@@ -108,14 +105,10 @@
 |---|---|---|---|---|
 | **泰康人寿保险有限责任公司海南分公司** | **[2027届校园招聘-海口-银行保险部-培训管理岗](https://jinliqiuzhi.com/jobs/1228691.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 海口 | 2026-12-28 | — |
 | **人保寿险甘肃省分公司** | **[人保寿险-甘肃分公司-综合类-队伍培训岗-2027届校招（省分本部）(J81180)](https://jinliqiuzhi.com/jobs/1225078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 兰州 | 2026-12-24 | — |
-| **南通中远海运川崎船舶工程** | **[安全教育岗](https://jinliqiuzhi.com/jobs/1219646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 南通 | 2026-12-22 | — |
 | **富德生命人寿** | **[2026年校园招聘-培训讲师岗（潍坊）](https://jinliqiuzhi.com/jobs/1212357.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 潍坊 | 2026-12-16 | — |
 | **中国人保** | **[人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（成安县支公司）(J81071)](https://jinliqiuzhi.com/jobs/1205752.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 邯郸 | 2026-12-10 | — |
 | **人保寿险公司** | **[人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（昌黎县支公司）(J81073)](https://jinliqiuzhi.com/jobs/1205754.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 秦皇岛 | 2026-12-10 | — |
 | **中国人保** | **[人保寿险公司-河北省分公司-综合类-组训岗-2027届校招（古冶县支公司）(J81074)](https://jinliqiuzhi.com/jobs/1205755.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 唐山 | 2026-12-10 | — |
-| **小鹏汽车** | **[【27届校招】海外技术讲师培训生](https://jinliqiuzhi.com/jobs/1186553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 广州 | 2026-12-01 | — |
-| ↳ | **[【27届校招】海外技术讲师培训生](https://jinliqiuzhi.com/jobs/1186542.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 广州 | 2026-12-01 | — |
-| **新华人寿保险股份有限公司金华中心支公司** | **[培训讲师岗（国有正式编制）](https://jinliqiuzhi.com/jobs/1188613.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E8%81%8C%E4%B8%9A%E5%9F%B9%E8%AE%AD)** | 金华 | 2026-12-01 | — |
 
 ## 教育产品研发
 
@@ -128,19 +121,18 @@
 | **广州虹科电子科技** | **[培训规划与运营专员(J10062)](https://jinliqiuzhi.com/jobs/1202830.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91)** | 上海、苏州 | 2026-12-10 | — |
 | **中国人保** | **[人保寿险-深圳市分公司-综合类-新人培训岗-（培训部）(J79490)](https://jinliqiuzhi.com/jobs/1195989.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E7%A0%94%E5%8F%91)** | 深圳 | 2026-12-05 | — |
 
-## 教育行政
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **核桃编程** | **[西安趣味C++校园招聘(J17193)](https://jinliqiuzhi.com/jobs/1216588.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 西安 | 2026-12-18 | — |
-| **青岛远洋船员职业学院** | **[学生管理岗（2701）](https://jinliqiuzhi.com/jobs/1182429.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 青岛 | 2026-11-30 | — |
-
 ## 特长培训
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **作业帮** | **[编程主讲（C++方向）-27秋招](https://jinliqiuzhi.com/jobs/1198630.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E7%89%B9%E9%95%BF%E5%9F%B9%E8%AE%AD)** | 北京 | 2026-12-08 | — |
 | **苏州新东方学校** | **[苏州-故事表演教师【2027届】(J68468)](https://jinliqiuzhi.com/jobs/1184183.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E7%89%B9%E9%95%BF%E5%9F%B9%E8%AE%AD)** | 苏州 | 2026-12-02 | — |
+
+## 教育行政
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **核桃编程** | **[西安趣味C++校园招聘(J17193)](https://jinliqiuzhi.com/jobs/1216588.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF)** | 西安 | 2026-12-18 | — |
 
 ## 其他
 
