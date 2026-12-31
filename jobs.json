@@ -1,7 +1,321 @@
 {
-  "updated": "2026-12-30",
-  "from": "2026-12-01",
+  "updated": "2026-12-31",
+  "from": "2026-12-02",
   "jobs": [
+    {
+      "id": 1232567,
+      "title": "影视编导教师",
+      "company": "浙江横店影视职业学院",
+      "brand": "浙江横店影视职业学院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233704495790426847",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "戏剧与影视学类",
+        "广播电视编导"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "戏剧与影视学、广播电视编导、影视导演专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有一定年限的相应工作经历或者实践经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 12000,
+      "skills": [
+        "中外电影史理论功底",
+        "影视美学理论与批评方法",
+        "经典作品解析",
+        "美学鉴赏与创作审美引导",
+        "短视频全流程创作",
+        "项目化实训教学能力",
+        "选题策划",
+        "拍摄执行",
+        "后期成片",
+        "主流全媒体平台生态与运营规则",
+        "内容运营",
+        "数据复盘",
+        "账号搭建",
+        "内容分发",
+        "增长运营",
+        "AIGC 短视频创作工具",
+        "全链路生产流程",
+        "AI 策划",
+        "AI 生成",
+        "AI 剪辑一体化创作"
+      ],
+      "posted_at": "2026-12-30T06:05:25",
+      "first_seen_at": "2026-12-30T21:04:33.230334",
+      "last_seen_at": "2026-12-30T21:23:23.354468"
+    },
+    {
+      "id": 1232568,
+      "title": "广播影视节目制作教师",
+      "company": "浙江横店影视职业学院",
+      "brand": "浙江横店影视职业学院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233704386084211550",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "网络与新媒体",
+        "数字媒体技术",
+        "广播电视编导",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本硕专业对口。\n电影艺术、数字媒体艺术、数字媒体技术、广播电视编导、网络与新媒体等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "影视后期制作能力",
+        "影视节目包装能力",
+        "剪辑调色软件",
+        "影视特效制作与合成软件",
+        "AIGC创作基础",
+        "AI 视频创作全流程",
+        "三维动画软件基础",
+        "三维动画创作全流程",
+        "AIGC三维模型创作",
+        "AI+3D动画创作全流程"
+      ],
+      "posted_at": "2026-12-30T06:04:24",
+      "first_seen_at": "2026-12-30T21:04:33.230334",
+      "last_seen_at": "2026-12-30T21:23:20.358255"
+    },
+    {
+      "id": 1232569,
+      "title": "影视动画教师",
+      "company": "浙江横店影视职业学院",
+      "brand": "浙江横店影视职业学院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233704320451746383",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "动画",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "广播电视，数字媒体艺术，摄影摄像，多媒体技术专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "动画审美功底",
+        "创作实践能力",
+        "传统动画运动规律",
+        "分镜叙事",
+        "手绘",
+        "定格",
+        "智能动画技术应用",
+        "AIGC",
+        "动捕",
+        "智能渲染",
+        "AI技术融入动画教学",
+        "跨媒介实验动画创作视野",
+        "多元影像实验手法"
+      ],
+      "posted_at": "2026-12-30T06:03:43",
+      "first_seen_at": "2026-12-30T21:04:33.230334",
+      "last_seen_at": "2026-12-30T21:23:51.713488"
+    },
+    {
+      "id": 1232570,
+      "title": "人物形象设计教师2",
+      "company": "浙江横店影视职业学院",
+      "brand": "浙江横店影视职业学院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233704253745531605",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "化妆品技术与工程",
+        "化妆品科学与技术",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "化妆品科学、化妆品技术、化妆品经营与管理、市场营销（美妆方向）等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "化妆品相关法规及国家职业标准",
+        "化妆品经营管理",
+        "市场推广知识",
+        "美妆门店运营",
+        "品牌营销",
+        "独立示范教学"
+      ],
+      "posted_at": "2026-12-30T06:03:03",
+      "first_seen_at": "2026-12-30T21:04:33.230334",
+      "last_seen_at": "2026-12-30T21:23:32.511205"
+    },
+    {
+      "id": 1232571,
+      "title": "人物形象设计教师1",
+      "company": "浙江横店影视职业学院",
+      "brand": "浙江横店影视职业学院",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233704178080287454",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "教师",
+      "category_l3": "教师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "艺术学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "人物形象设计、化妆、美容艺术等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "形象设计",
+        "化妆专业",
+        "实操授课能力",
+        "美业行业动态",
+        "妆面",
+        "发型",
+        "整体造型",
+        "示范教学"
+      ],
+      "posted_at": "2026-12-30T06:02:19",
+      "first_seen_at": "2026-12-30T21:04:33.230334",
+      "last_seen_at": "2026-12-30T21:23:26.996874"
+    },
     {
       "id": 1227821,
       "title": "北京-国际青少英语教师(J68839)",
@@ -55,7 +369,7 @@
       ],
       "posted_at": "2026-12-28T02:39:35",
       "first_seen_at": "2026-12-28T19:43:50.750911",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1227822,
@@ -109,7 +423,7 @@
       ],
       "posted_at": "2026-12-28T02:25:07",
       "first_seen_at": "2026-12-28T19:43:50.750911",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1228691,
@@ -158,7 +472,7 @@
       "skills": [],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:58:36.149212",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1225755,
@@ -213,7 +527,7 @@
       ],
       "posted_at": "2026-12-25T06:53:22",
       "first_seen_at": "2026-12-25T19:28:16.039702",
-      "last_seen_at": "2026-12-29T19:58:07.527581"
+      "last_seen_at": "2026-12-30T20:01:54.429110"
     },
     {
       "id": 1224894,
@@ -260,7 +574,7 @@
       "skills": [],
       "posted_at": "2026-12-24T09:21:15",
       "first_seen_at": "2026-12-24T20:56:23.349977",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1225159,
@@ -317,7 +631,7 @@
       ],
       "posted_at": "2026-12-24T09:20:53",
       "first_seen_at": "2026-12-24T22:16:24.434036",
-      "last_seen_at": "2026-12-29T22:20:24.571474"
+      "last_seen_at": "2026-12-30T22:14:50.656742"
     },
     {
       "id": 1224116,
@@ -372,7 +686,7 @@
       ],
       "posted_at": "2026-12-24T09:00:56",
       "first_seen_at": "2026-12-24T19:45:49.453127",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1224117,
@@ -427,7 +741,7 @@
       ],
       "posted_at": "2026-12-24T08:36:18",
       "first_seen_at": "2026-12-24T19:45:49.453127",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1225078,
@@ -484,7 +798,7 @@
       ],
       "posted_at": "2026-12-24T03:05:17",
       "first_seen_at": "2026-12-24T21:48:21.959212",
-      "last_seen_at": "2026-12-29T21:48:22.456648"
+      "last_seen_at": "2026-12-30T21:34:22.096510"
     },
     {
       "id": 1223919,
@@ -538,7 +852,7 @@
       "skills": [],
       "posted_at": "2026-12-24T02:00:53",
       "first_seen_at": "2026-12-24T19:24:21.178138",
-      "last_seen_at": "2026-12-29T19:58:07.527581"
+      "last_seen_at": "2026-12-30T20:01:54.429110"
     },
     {
       "id": 1223088,
@@ -589,7 +903,7 @@
       ],
       "posted_at": "2026-12-23T00:11:08",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1223090,
@@ -639,7 +953,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1223089,
@@ -690,7 +1004,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1220528,
@@ -769,7 +1083,7 @@
       ],
       "posted_at": "2026-12-22T10:55:36",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1221100,
@@ -847,7 +1161,7 @@
       ],
       "posted_at": "2026-12-22T10:52:03",
       "first_seen_at": "2026-12-22T20:58:42.135616",
-      "last_seen_at": "2026-12-29T21:20:22.850190"
+      "last_seen_at": "2026-12-30T21:18:23.419564"
     },
     {
       "id": 1220544,
@@ -902,7 +1216,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1220543,
@@ -958,7 +1272,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1220542,
@@ -1012,7 +1326,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1220541,
@@ -1068,7 +1382,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1220540,
@@ -1122,7 +1436,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1220539,
@@ -1176,7 +1490,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1220538,
@@ -1232,7 +1546,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1220536,
@@ -1286,7 +1600,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1220534,
@@ -1343,7 +1657,7 @@
       ],
       "posted_at": "2026-12-22T09:54:38",
       "first_seen_at": "2026-12-22T20:15:06.046190",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1220573,
@@ -1401,7 +1715,7 @@
       ],
       "posted_at": "2026-12-22T08:12:26",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1220173,
@@ -1450,7 +1764,7 @@
       "skills": [],
       "posted_at": "2026-12-22T07:25:36",
       "first_seen_at": "2026-12-22T19:33:51.354115",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1220174,
@@ -1499,7 +1813,7 @@
       "skills": [],
       "posted_at": "2026-12-22T07:23:28",
       "first_seen_at": "2026-12-22T19:33:51.354115",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1221101,
@@ -1554,7 +1868,7 @@
       ],
       "posted_at": "2026-12-22T06:44:01",
       "first_seen_at": "2026-12-22T20:58:42.135616",
-      "last_seen_at": "2026-12-29T21:20:22.850190"
+      "last_seen_at": "2026-12-30T21:18:23.419564"
     },
     {
       "id": 1220700,
@@ -1604,7 +1918,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1218869,
@@ -1646,7 +1960,7 @@
       ],
       "posted_at": "2026-12-21T00:11:33",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1218870,
@@ -1687,7 +2001,7 @@
       ],
       "posted_at": "2026-12-21T00:10:59",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1218872,
@@ -1736,7 +2050,7 @@
       ],
       "posted_at": "2026-12-21T00:09:44",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1219039,
@@ -1785,7 +2099,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1218871,
@@ -1838,7 +2152,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1219052,
@@ -1885,7 +2199,7 @@
       "skills": [],
       "posted_at": "2026-12-19T03:06:48",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1216588,
@@ -1943,7 +2257,7 @@
       "skills": [],
       "posted_at": "2026-12-18T09:11:22",
       "first_seen_at": "2026-12-18T21:26:40.153431",
-      "last_seen_at": "2026-12-29T21:43:36.393187"
+      "last_seen_at": "2026-12-30T21:30:05.087184"
     },
     {
       "id": 1216252,
@@ -2005,7 +2319,7 @@
       ],
       "posted_at": "2026-12-18T07:23:36",
       "first_seen_at": "2026-12-18T20:54:46.633541",
-      "last_seen_at": "2026-12-29T21:07:00.965788"
+      "last_seen_at": "2026-12-30T20:53:04.377399"
     },
     {
       "id": 1215201,
@@ -2058,7 +2372,7 @@
       ],
       "posted_at": "2026-12-18T07:17:09",
       "first_seen_at": "2026-12-18T19:07:23.724051",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1215202,
@@ -2113,7 +2427,7 @@
       ],
       "posted_at": "2026-12-18T07:13:48",
       "first_seen_at": "2026-12-18T19:07:23.724051",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1218918,
@@ -2165,7 +2479,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:26:16",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1218919,
@@ -2214,7 +2528,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:24:34",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1215451,
@@ -2268,7 +2582,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-29T19:28:59.137018"
+      "last_seen_at": "2026-12-30T19:26:59.996615"
     },
     {
       "id": 1215365,
@@ -2322,7 +2636,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-29T19:23:44.599889"
+      "last_seen_at": "2026-12-30T19:23:43.446517"
     },
     {
       "id": 1214390,
@@ -2378,7 +2692,7 @@
       ],
       "posted_at": "2026-12-17T09:44:01",
       "first_seen_at": "2026-12-17T20:11:07.014024",
-      "last_seen_at": "2026-12-29T21:20:22.850190"
+      "last_seen_at": "2026-12-30T21:18:23.419564"
     },
     {
       "id": 1218961,
@@ -2427,7 +2741,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1212213,
@@ -2486,7 +2800,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1212357,
@@ -2535,7 +2849,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:45:38",
       "first_seen_at": "2026-12-16T20:42:37.569997",
-      "last_seen_at": "2026-12-29T21:01:39.504520"
+      "last_seen_at": "2026-12-30T20:59:33.483417"
     },
     {
       "id": 1207368,
@@ -2593,7 +2907,7 @@
       ],
       "posted_at": "2026-12-14T09:24:54",
       "first_seen_at": "2026-12-14T20:26:56.787083",
-      "last_seen_at": "2026-12-29T20:01:00.945418"
+      "last_seen_at": "2026-12-30T20:02:45.901932"
     },
     {
       "id": 1207701,
@@ -2650,64 +2964,7 @@
       ],
       "posted_at": "2026-12-14T09:24:02",
       "first_seen_at": "2026-12-14T21:00:39.024118",
-      "last_seen_at": "2026-12-29T21:20:22.850190"
-    },
-    {
-      "id": 1207931,
-      "title": "网络营销与直播电商教师",
-      "company": "浙江横店影视职业学院",
-      "brand": "浙江横店影视职业学院",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231399718863766807",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "教师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "人工智能",
-        "艺术学",
-        "摄影"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "岗位基础要求：硕士研究生及以上学历，专业对口。\n数字媒体、人工智能、摄影、编导等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [
-        "网络营销",
-        "直播",
-        "新媒体运营流程及策略",
-        "电商数据分析工具",
-        "短视频剪辑等相关软件"
-      ],
-      "posted_at": "2026-12-14T08:29:17",
-      "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:18:23.419564"
     },
     {
       "id": 1202830,
@@ -2775,7 +3032,7 @@
       ],
       "posted_at": "2026-12-10T06:38:24",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1205752,
@@ -2836,7 +3093,7 @@
       ],
       "posted_at": "2026-12-10T01:41:02",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-29T21:48:22.456648"
+      "last_seen_at": "2026-12-30T21:34:22.096510"
     },
     {
       "id": 1205754,
@@ -2898,7 +3155,7 @@
       ],
       "posted_at": "2026-12-10T01:39:43",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-29T21:48:22.456648"
+      "last_seen_at": "2026-12-30T21:34:22.096510"
     },
     {
       "id": 1205755,
@@ -2959,7 +3216,7 @@
       ],
       "posted_at": "2026-12-10T01:39:10",
       "first_seen_at": "2026-12-12T01:24:59.206073",
-      "last_seen_at": "2026-12-29T21:48:22.456648"
+      "last_seen_at": "2026-12-30T21:34:22.096510"
     },
     {
       "id": 1202934,
@@ -3015,103 +3272,7 @@
       ],
       "posted_at": "2026-12-10T00:46:56",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
-    },
-    {
-      "id": 1202789,
-      "title": "小学各科目老师",
-      "company": "河北阳光教育科技集团有限公司",
-      "brand": "河北阳光教育科技集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19jsyxjoVGRFrdL3Bg2yZ.jpg",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230782806421144710",
-      "status": "open",
-      "cities": [
-        "石家庄"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "石家庄"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "小学教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "统招本科、硕士及博士学历，应往届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-09T16:00:00",
-      "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
-    },
-    {
-      "id": 1202788,
-      "title": "初高中各科目老师",
-      "company": "河北阳光教育科技集团有限公司",
-      "brand": "河北阳光教育科技集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19jsyxjoVGRFrdL3Bg2yZ.jpg",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230782806773466246",
-      "status": "open",
-      "cities": [
-        "石家庄"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "石家庄"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "教师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "教育学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "教学相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-09T16:00:00",
-      "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1198776,
@@ -3169,7 +3330,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:05:22.289758",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1198630,
@@ -3227,7 +3388,7 @@
       ],
       "posted_at": "2026-12-08T02:30:28",
       "first_seen_at": "2026-12-08T21:16:38.983444",
-      "last_seen_at": "2026-12-29T21:27:48.486039"
+      "last_seen_at": "2026-12-30T21:22:33.115701"
     },
     {
       "id": 1195989,
@@ -3282,7 +3443,7 @@
       ],
       "posted_at": "2026-12-05T12:36:59",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1193719,
@@ -3336,7 +3497,7 @@
       ],
       "posted_at": "2026-12-04T06:16:24",
       "first_seen_at": "2026-12-04T22:10:31.348964",
-      "last_seen_at": "2026-12-29T20:30:08.199342"
+      "last_seen_at": "2026-12-30T20:27:57.072360"
     },
     {
       "id": 1192700,
@@ -3385,7 +3546,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1191742,
@@ -3446,7 +3607,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:05:21.239170",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1184258,
@@ -3504,7 +3665,7 @@
       ],
       "posted_at": "2026-12-03T02:14:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1184265,
@@ -3556,7 +3717,7 @@
       "skills": [],
       "posted_at": "2026-12-03T02:13:48",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1184268,
@@ -3612,7 +3773,7 @@
       ],
       "posted_at": "2026-12-03T02:13:23",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1184272,
@@ -3668,7 +3829,7 @@
       ],
       "posted_at": "2026-12-03T02:12:25",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1184274,
@@ -3727,7 +3888,7 @@
       ],
       "posted_at": "2026-12-03T02:12:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1184180,
@@ -3781,7 +3942,7 @@
       ],
       "posted_at": "2026-12-02T09:26:55",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1184183,
@@ -3834,7 +3995,7 @@
       ],
       "posted_at": "2026-12-02T09:25:48",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     },
     {
       "id": 1184199,
@@ -3887,169 +4048,7 @@
       ],
       "posted_at": "2026-12-02T09:24:49",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-29T19:11:50.636776"
-    },
-    {
-      "id": 1188603,
-      "title": "体育教师",
-      "company": "浙江横店影视职业学院",
-      "brand": "浙江横店影视职业学院",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229626926350729231",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "教师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "教育学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "硕士研究生及以上学历，专业对口。\n体育专业健美操方向。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4000,
-      "salary_max": 8000,
-      "skills": [
-        "健美操方向",
-        "健美国家二级运动员及以上证书",
-        "国家裁判员证书"
-      ],
-      "posted_at": "2026-12-02T02:58:29",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
-    },
-    {
-      "id": 1188604,
-      "title": "计算机教师",
-      "company": "浙江横店影视职业学院",
-      "brand": "浙江横店影视职业学院",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229626884105703418",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "教师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "人工智能",
-        "计算机类",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机、信息技术、人工智能等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [
-        "office、wps等传统办公软件",
-        "人工智能领域有突出专长",
-        "实际人工智能项目"
-      ],
-      "posted_at": "2026-12-02T02:58:02",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
-    },
-    {
-      "id": 1188605,
-      "title": "舞台艺术设计与制作教师",
-      "company": "浙江横店影视职业学院",
-      "brand": "浙江横店影视职业学院",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229626837599256591",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "教育培训",
-      "subcategory": "教师",
-      "category_l3": "教师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "戏剧影视美术设计"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "专业对口。\n舞台、戏剧影视、灯光设计专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4000,
-      "salary_max": 8000,
-      "skills": [
-        "各种灯光参数、功能、使用方法",
-        "各种灯具连接和原理",
-        "灯光控台操控",
-        "灯光编程及运用"
-      ],
-      "posted_at": "2026-12-02T02:57:13",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T19:07:58.387537"
     }
   ]
 }
