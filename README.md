@@ -1,8 +1,8 @@
 # 2027 教育培训校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **73** 个，每天自动更新。
+最近 30 天企业官网新发布的教育培训方向的校招岗位（含教师、教研与教育产品研发岗位），兼顾 2026 届春招补录与 2027 届校招，共 **66** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>73</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>66</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">锦鲤求职 · 教育培训校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/education.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_education_campus">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [教师](#教师)（55）
+- [教师](#教师)（48）
 - [教育产品研发](#教育产品研发)（6）
 - [职业培训](#职业培训)（6）
 - [教育行政](#教育行政)（3）
@@ -89,13 +89,6 @@
 | **三亚城市职业学院** | **[安全技术与管理专业教师](https://jinliqiuzhi.com/jobs/1202934.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 三亚 | 2026-12-10 | — |
 | **上海海事职业技术学院** | **[心理教师（2027）](https://jinliqiuzhi.com/jobs/1198776.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 上海 | 2026-12-09 | — |
 | **作业帮** | **[雪球-佛山-主讲](https://jinliqiuzhi.com/jobs/1193719.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 佛山 | 2026-12-04 | — |
-| **河北雄安博奥高级中学** | **[高中历史教师](https://jinliqiuzhi.com/jobs/1192700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 保定 | 2026-12-04 | — |
-| **上海海事职业技术学院** | **[基础课教师（2027）](https://jinliqiuzhi.com/jobs/1191742.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 上海 | 2026-12-04 | — |
-| **太原新东方学校** | **[太原--脑力思维教师(J68473)](https://jinliqiuzhi.com/jobs/1184258.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 太原 | 2026-12-03 | — |
-| ↳ | **[太原-双语素养教师(J68474)](https://jinliqiuzhi.com/jobs/1184265.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 太原 | 2026-12-03 | — |
-| ↳ | **[太原--高中语文教师(J68476)](https://jinliqiuzhi.com/jobs/1184268.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 太原 | 2026-12-03 | — |
-| ↳ | **[太原--高中英语教师(J68477)](https://jinliqiuzhi.com/jobs/1184272.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 太原 | 2026-12-03 | — |
-| ↳ | **[太原--学习机语文教师(J68479)](https://jinliqiuzhi.com/jobs/1184274.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_education_campus&utm_content=%E6%95%99%E5%B8%88)** | 太原 | 2026-12-03 | — |
 
 ## 教育产品研发
 
